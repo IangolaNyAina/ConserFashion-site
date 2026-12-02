@@ -1,16 +1,23 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Resources · ConserFashion</title>
-  <meta name="description" content="ConserFashion resources: photo gallery, videos and blog articles on workshops, upcycling, natural dyes and the conservation leaders we dress.">
+  <meta name="description"
+    content="ConserFashion resources: photo gallery, videos and blog articles on workshops, upcycling, natural dyes and the conservation leaders we dress.">
   <meta name="theme-color" content="#F7F0E6">
   <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
-  <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <script>try { var q = location.search; if (/[?&]lang=fr/.test(q) || (!/[?&]lang=en/.test(q) && localStorage.getItem('cf-lang') === 'fr')) document.documentElement.classList.add('lang-pending') } catch (e) { }</script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="fr.js" defer></script>
   <script src="i18n.js" defer></script>
@@ -18,6 +25,7 @@
   <script src="lightbox.js" defer></script>
   <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -29,7 +37,10 @@
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Main">
         <div class="nav-item has-sub">
-          <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="sub-who">Who we are<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></button>
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="sub-who">Who we are<svg
+              viewBox="0 0 12 12" aria-hidden="true">
+              <path d="M2 4.5l4 4 4-4" />
+            </svg></button>
           <div class="sub-menu" id="sub-who">
             <div class="sub-menu-inner">
               <a href="index.html#mission"><strong>Mission</strong><span>Our vision, mission and objectives</span></a>
@@ -45,10 +56,12 @@
       </nav>
       <div class="header-actions">
         <div class="lang" role="group" aria-label="Language">
-          <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+          <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button
+            type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
         </div>
         <a href="index.html#contact" class="btn btn-primary btn-sm">Get in touch</a>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav"><span
+            class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
       </div>
     </div>
   </header>
@@ -62,22 +75,19 @@
           <div class="hero-board-copy">
             <h1 id="page-title" class="page-title">Images, films and
               <span class="circled" data-i18n="res-title-stories">stories
-                <svg class="scribble" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M156 10C70 6 8 28 9 62c1 36 86 50 168 46 80-4 115-28 111-56C284 22 214 8 136 14c-40 3-68 10-88 20"/></svg>
+                <svg class="scribble" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true">
+                  <path
+                    d="M156 10C70 6 8 28 9 62c1 36 86 50 168 46 80-4 115-28 111-56C284 22 214 8 136 14c-40 3-68 10-88 20" />
+                </svg>
               </span>
             </h1>
-            <p class="body-lg page-hero-lede">Photos from the field, videos and articles from our blog: everything you need to discover ConserFashion, or to write about it.</p>
+            <p class="body-lg page-hero-lede">Photos from the field, videos and articles from our blog: everything you
+              need to discover ConserFashion, or to write about it.</p>
             <nav class="jump" aria-label="Resources">
               <a class="chip" href="#gallery">Photo gallery</a>
               <a class="chip" href="#videos">Videos</a>
               <a class="chip" href="#blog">Blog</a>
             </nav>
-          </div>
-          <!-- Moodboard collage: decorative photos and the swatches of the collections -->
-          <div class="collage" aria-hidden="true">
-            <img src="assets/summit.jpg" alt="" width="642" height="642">
-            <img src="assets/l-imogen.jpg" alt="" width="768" height="1024">
-            <img src="assets/movement.jpg" alt="" width="1600" height="1037">
-            <ul class="swatches"><li style="--c: var(--sand)"></li><li style="--c: var(--stone)"></li><li style="--c: var(--olive)"></li><li style="--c: var(--plum)"></li><li style="--c: var(--sage)"></li></ul>
           </div>
         </div>
       </div>
@@ -91,25 +101,28 @@
             <p class="eyebrow">01 · Photo gallery</p>
             <h2 id="gallery-title" class="h2">Life in the field</h2>
           </div>
-          <p class="section-head-aside">Workshops, runways, planting days and the leaders who wear our pieces. Select a photo to see it in full.</p>
+          <p class="section-head-aside">Red carpets, conferences, the coast and the people who wear our pieces. Select a
+            photo to see it in full.</p>
         </div>
-        <ul class="gallery" data-lightbox data-preview="12">
-          <li><button type="button" class="media gallery-item"><img src="assets/movement.jpg" alt="A group of young people wearing ConserFashion pieces, gathered in a garden" width="1600" height="1037" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/l-imogen.jpg" alt="Imogen in ConserFashion wax-print trousers" width="768" height="1024" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-group.jpg" alt="Workshop participants holding up their plant-dyed fabrics in a garden" width="1600" height="900" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/runway-dress.jpg" alt="A patchwork dress and cape shown on a mannequin under stage lights" width="614" height="960" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/reforest-team.jpg" alt="The team holding seedlings during a planting day" width="700" height="560" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-print.jpg" alt="Fabric printed with leaves and flowers, hanging on a curtain" width="900" height="1600" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/runway-jury.jpg" alt="The jury and winners on stage, several wearing ConserFashion pieces" width="900" height="601" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/hajaniaina.jpg" alt="A man in a ConserFashion blazer in front of a tall ship" width="1200" height="1312" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/ecoprintpeople.jpeg" alt="Workshop participants holding up their eco-printed scarves" width="1285" height="900" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/ocean-day-2.jpg" alt="A guest in a ConserFashion shirt on the Ocean Day red carpet" width="660" height="989" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/summit.jpg" alt="A speaker in a ConserFashion jacket on stage at a leadership summit" width="642" height="642" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/collection/earrings-drops.jpg" alt="Triangle earrings in black, white and blue printed fabric" width="900" height="1600" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/workshop-girls.jpg" alt="Young women crocheting during a workshop" width="576" height="768" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/mirindra.jpg" alt="A woman in a ConserFashion jacket in a garden" width="1400" height="1026" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/l-sarobidy.jpg" alt="A leader in a colourful ConserFashion jacket giving a talk" width="480" height="480" loading="lazy"></button></li>
-          <li><button type="button" class="media gallery-item"><img src="assets/reforest-hands.jpg" alt="Hands planting a seedling" width="629" height="800" loading="lazy"></button></li>
+        <!-- The photos of assets/PhotoGallery (resized copies in web/), each whole, in justified rows:
+             --ar is a photo's width / height -->
+        <ul class="gallery photo-wall" data-lightbox style="--row: 17cqi">
+          <li style="--ar: 1.500"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/img_7242.jpg" alt="Models on stage in ConserFashion pieces, with wax-print bags and coats" width="1600" height="1067" loading="lazy"></button></li>
+          <li style="--ar: 0.667"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-16.jpg" alt="A woman in a wax-print jacket and white trousers on the Ocean Day red carpet" width="1067" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 0.563"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/20240220_132129.jpg" alt="Three people in ConserFashion outfits on stage at Ocean Innovation Africa" width="901" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 1.333"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/whatsapp-image-2025-05-08-19.56.28_61b71a02.jpg" alt="A group in ConserFashion outfits on a beach by the mangroves" width="1600" height="1200" loading="lazy"></button></li>
+          <li style="--ar: 0.667"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-19.jpg" alt="A man in a white shirt with wax-print panels on the Ocean Day red carpet" width="1067" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 1.776"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/20240220_154950.jpg" alt="Conference participants, several in ConserFashion pieces, in a group photo" width="1600" height="901" loading="lazy"></button></li>
+          <li style="--ar: 0.667"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-38.jpg" alt="A woman in a blue wax-print dress with a draped sleeve on the Ocean Day red carpet" width="1067" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 0.563"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/20240220_162650.jpg" alt="A woman in a wax-print dress in front of a giant aquarium" width="901" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 0.667"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-32.jpg" alt="A man in a wax-print shirt on the Ocean Day red carpet" width="1067" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 1.500"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-29.jpg" alt="Two guests in wax-print outfits on the Ocean Day red carpet, seen from behind" width="1600" height="1067" loading="lazy"></button></li>
+          <li style="--ar: 1.500"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-34.jpg" alt="Guests in ConserFashion pieces gathered around a laptop at Ocean Day" width="1600" height="1067" loading="lazy"></button></li>
+          <li style="--ar: 0.667"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-40.jpg" alt="A man in a navy jacket with wax-print panels on the Ocean Day red carpet" width="1067" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 0.563"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/20240220_172346.jpg" alt="A woman in a wax-print dress posing by an aquarium window" width="901" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 0.750"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/whatsapp-image-2025-05-09-15.31.38_ff49dc8b.jpg" alt="A fisherman in a wax-print hoodie with his nets in a coastal village" width="1200" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 0.667"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/ocean-day-39.jpg" alt="The blue wax-print dress with its draped sleeve, full length" width="1067" height="1600" loading="lazy"></button></li>
+          <li style="--ar: 0.667"><button type="button" class="media gallery-item"><img src="assets/PhotoGallery/web/whatsapp-image-2026-03-24-at-18.27.366.jpg" alt="A woman in a long blue printed dress at Ocean Innovation Africa" width="1068" height="1600" loading="lazy"></button></li>
         </ul>
       </div>
     </section>
@@ -122,41 +135,45 @@
             <p class="eyebrow eyebrow-light">02 · Videos</p>
             <h2 id="videos-title" class="h2">Watch the movement</h2>
           </div>
-          <p class="section-head-aside">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus.</p>
+          <p class="section-head-aside">Films from the field: the leaders we dress, our workshops and the forests we help
+            replant.</p>
         </div>
-        <!-- Replace each frame with the video embed (YouTube, Vimeo or <video>) once it is online -->
+        <!-- SAMPLE VIDEOS taken from the internet, only to check that the players work.
+             To show your own film, replace the src of each <source> with your file,
+             e.g. src="assets/videos/ocean-defenders.mp4" (the assets/videos folder is
+             ignored by git), and the poster with a photo of the film. -->
         <div class="videos rail">
           <figure class="video">
             <div class="video-frame">
-              <img src="assets/ocean-defenders.jpg" alt="" width="672" height="504" loading="lazy">
-              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
-              <span class="video-soon">Video coming soon</span>
+              <video controls playsinline preload="none" poster="assets/ocean-defenders.jpg">
+                <source src="https://vjs.zencdn.net/v/oceans.mp4" type="video/mp4">
+              </video>
             </div>
             <figcaption>
-              <h3>Lorem ipsum dolor sit amet</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet.</p>
+              <h3>Ocean Defenders film</h3>
+              <p>Style, cultural identity and marine conservation: our outfits for the Ocean Defenders film.</p>
             </figcaption>
           </figure>
           <figure class="video">
             <div class="video-frame">
-              <img src="assets/collection/reunion-workshop-1.jpg" alt="" width="1028" height="752" loading="lazy">
-              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
-              <span class="video-soon">Video coming soon</span>
+              <video controls playsinline preload="none" poster="assets/collection/reunion-workshop-1.jpg">
+                <source src="https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_5MB.mp4" type="video/mp4">
+              </video>
             </div>
             <figcaption>
-              <h3>Consectetur adipiscing elit</h3>
-              <p>Donec ullamcorper nulla non metus auctor fringilla.</p>
+              <h3>Eco-print workshop</h3>
+              <p>Leaves and flowers pressed onto fabric, step by step.</p>
             </figcaption>
           </figure>
           <figure class="video">
             <div class="video-frame">
-              <img src="assets/reforest-kids.jpg" alt="" width="720" height="576" loading="lazy">
-              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
-              <span class="video-soon">Video coming soon</span>
+              <video controls playsinline preload="none" poster="assets/reforest-kids.jpg">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+              </video>
             </div>
             <figcaption>
-              <h3>Integer posuere erat</h3>
-              <p>Vestibulum id ligula porta felis euismod semper.</p>
+              <h3>A planting day in Andasibe</h3>
+              <p>Each planting season, our team joins local communities to plant the trees our sales help pay for.</p>
             </figcaption>
           </figure>
         </div>
@@ -171,38 +188,51 @@
             <p class="eyebrow">03 · Blog</p>
             <h2 id="blog-title" class="h2">Stories from the seams</h2>
           </div>
-          <p class="section-head-aside">News from our workshops, research and collections, and portraits of the leaders who protect nature.</p>
+          <p class="section-head-aside">News from our workshops, research and collections, and portraits of the leaders
+            who protect nature.</p>
         </div>
         <ul class="posts rail">
           <li class="post post-card">
             <a href="article-eco-print.html" class="post-link">
-              <div class="media"><img src="assets/ccia.jpg" alt="Participants laying leaves on fabric around a workshop table" width="1028" height="752" loading="lazy"><span class="tag-chip">Community</span></div>
+              <div class="media"><img src="assets/ccia.jpg"
+                  alt="Participants laying leaves on fabric around a workshop table" width="1028" height="752"
+                  loading="lazy"><span class="tag-chip">Community</span></div>
               <div class="post-body">
-                <p class="post-meta"><time datetime="2026-11-18">18 Nov 2026</time><span aria-hidden="true">·</span><span>5 min read</span></p>
+                <p class="post-meta"><time datetime="2026-11-18">18 Nov 2026</time><span
+                    aria-hidden="true">·</span><span>5 min read</span></p>
                 <h3>Empowering Women Entrepreneurs in Cultural Tourism</h3>
-                <p class="post-excerpt">A day of encounters, exchanges and shared experiences at the launch of the Indian Ocean regional programme.</p>
+                <p class="post-excerpt">A day of encounters, exchanges and shared experiences at the launch of the
+                  Indian Ocean regional programme.</p>
                 <span class="post-more">Read article <span aria-hidden="true">→</span></span>
               </div>
             </a>
           </li>
           <li class="post post-card">
             <a href="article-crochet-bags.html" class="post-link">
-              <div class="media"><img src="assets/imic.jpg" alt="Children crocheting bags from old T-shirts" width="681" height="681" loading="lazy"><span class="tag-chip">Training</span></div>
+              <div class="media"><img src="assets/imic2.jpg" alt="Children crocheting bags from old T-shirts"
+                  width="681" height="681" loading="lazy"><span class="tag-chip">Training</span></div>
               <div class="post-body">
-                <p class="post-meta"><time datetime="2026-11-04">14 Nov 2026</time><span aria-hidden="true">·</span><span>4 min read</span></p>
+                <p class="post-meta"><time datetime="2026-11-04">14 Nov 2026</time><span
+                    aria-hidden="true">·</span><span>4 min read</span></p>
                 <h3>From Idea to Brand: A Creative Journey</h3>
-                <p class="post-excerpt">Selected to take part in the IMIC programme, ConserFashion joined a learning experience focused on brand development, creative vision and turning ideas into meaningful identities.</p>
+                <p class="post-excerpt">Selected to take part in the IMIC programme, ConserFashion joined a learning
+                  experience focused on brand development, creative vision and turning ideas into meaningful identities.
+                </p>
                 <span class="post-more">Read article <span aria-hidden="true">→</span></span>
               </div>
             </a>
           </li>
           <li class="post post-card">
             <a href="article-natural-dyes.html" class="post-link">
-              <div class="media"><img src="assets/blueinvest.jpeg" alt="Glasses of natural dye baths in a gradient of colours" width="640" height="320" loading="lazy"><span class="tag-chip">Innovation</span></div>
+              <div class="media"><img src="assets/blueinvest.jpeg"
+                  alt="Glasses of natural dye baths in a gradient of colours" width="640" height="320"
+                  loading="lazy"><span class="tag-chip">Innovation</span></div>
               <div class="post-body">
-                <p class="post-meta"><time datetime="2026-10-21">02 Nov 2026</time><span aria-hidden="true">·</span><span>6 min read</span></p>
+                <p class="post-meta"><time datetime="2026-10-21">02 Nov 2026</time><span
+                    aria-hidden="true">·</span><span>6 min read</span></p>
                 <h3>Blue Invest Africa: Connecting Innovation and Opportunity</h3>
-                <p class="post-excerpt">ConserFashion presented its vision for sustainable textile innovation, highlighting opportunities , environmental responsibility and the blue economy.</p>
+                <p class="post-excerpt">ConserFashion presented its vision for sustainable textile innovation,
+                  highlighting opportunities , environmental responsibility and the blue economy.</p>
                 <span class="post-more">Read article <span aria-hidden="true">→</span></span>
               </div>
             </a>
@@ -240,15 +270,6 @@
         <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
         <a href="#">LinkedIn · Conserfashion</a>
       </div>
-      <form class="footer-col newsletter" onsubmit="return false">
-        <h2>Stories from the leaders</h2>
-        <p>News from our workshops, collections and the people who protect nature.</p>
-        <label class="visually-hidden" for="nl-email">Email address</label>
-        <div class="field">
-          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
-          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
-        </div>
-      </form>
     </div>
     <div class="container footer-bottom">
       <p>© 2026 ConserFashion · Made in Madagascar</p>
@@ -267,4 +288,5 @@
     </div>
   </dialog>
 </body>
+
 </html>

@@ -8,6 +8,9 @@
   <meta name="theme-color" content="#F7F0E6">
   <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
   <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
@@ -74,20 +77,15 @@
               <a class="chip" href="#events">Events &amp; runways</a>
             </nav>
           </div>
-          <!-- Moodboard collage: decorative photos and the swatches of the collections -->
-          <div class="collage" aria-hidden="true">
-            <img src="assets/indg.jpeg" alt="" width="641" height="640">
-            <img src="assets/runway-cape.jpg" alt="" width="720" height="1080">
-            <img src="assets/reforest-kids.jpg" alt="" width="720" height="576">
-            <ul class="swatches"><li style="--c: var(--sand)"></li><li style="--c: var(--stone)"></li><li style="--c: var(--olive)"></li><li style="--c: var(--plum)"></li><li style="--c: var(--sage)"></li></ul>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- ============ PROJECTS ============
          One chapter per area: a title, a short description and four photos.
-         Add photos to a .photo-grid freely: --cols sets the columns. -->
+         Each .photo-wall shows its photos whole, two per row: --ar is a
+         photo's width / height, --row the height of a row (share of the width). -->
+
 
     <!-- 01 · Textile upcycling -->
     <section class="section chapter-section paper" id="upcycling" aria-labelledby="upcycling-title">
@@ -101,11 +99,11 @@
             <p>We believe that textiles can have more than one life. It promotes responsible consumption and a more circular approach to fashion.</p>
           </div>
         </div>
-        <div class="photo-grid" data-lightbox style="--cols: 2">
-          <button type="button" class="media gallery-item"><img src="assets/PXL_20261015_070810329.MP.jpg" alt="Children crocheting bags from old T-shirts" width="681" height="681" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/57-IMG_7937.jpg" alt="Young women crocheting during a workshop" width="576" height="768" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/WhatsApp Image 2025-02-12 at 14.47.59.jpeg" alt="Crochet bags made from old T-shirts" width="681" height="681" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/PXL_20250812_083812926.PORTRAIT.jpg" alt="Bales of imported second-hand clothes stacked in a Malagasy warehouse" width="717" height="538" loading="lazy"></button>
+        <div class="photo-wall" data-lightbox style="--row: 40cqi">
+          <button type="button" class="media gallery-item" style="--ar: 0.5625"><img src="assets/web/pxl_20261015_070810329.mp.jpg" alt="A woman from behind in a black jacket with an upcycled green wax-print panel" width="900" height="1600" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.559"><img src="assets/WhatsApp Image 2025-02-12 at 14.47.59.jpeg" alt="Three women at the ConserFashion booth in upcycled denim and wax-print jackets" width="1012" height="649" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.015"><img src="assets/web/57-img_7937.jpg" alt="A white jacket decorated with blue hand-drawn motifs" width="1600" height="1577" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.238"><img src="assets/web/pxl_20250812_083812926.portrait.jpg" alt="A cropped denim jacket with wax-print cuffs and pockets" width="1600" height="1292" loading="lazy"></button>
         </div>
       </div>
     </section>
@@ -141,11 +139,11 @@
             <p>Through techniques such as indigo dyeing, ecoprint and natural mordant pastes, we explore alternative ways of colouring textiles while promoting more environmentally conscious practices.</p>
           </div>
         </div>
-        <div class="photo-grid" data-lightbox style="--cols: 2">
-          <button type="button" class="media gallery-item"><img src="assets/indigoresult.jpeg" alt="Glasses of natural dye baths in a gradient of colours" width="640" height="320" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/IMG-20261127-WA0072.jpg"alt="Squares of fabric dyed with indigo in shibori patterns, drying on the grass" width="641" height="640" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/mordant.jpeg" alt="Squares of fabric printed with leaves, drying on the grass" width="761" height="916" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/collection/reunion-workshop-3.jpg" alt="A participant holding up a piece of fabric printed with leaves" width="1028" height="752" loading="lazy"></button>
+        <div class="photo-wall" data-lightbox style="--row: 28cqi">
+          <button type="button" class="media gallery-item" style="--ar: 2"><img src="assets/indigoresult.jpeg" alt="Squares of indigo-dyed fabric drying on a line" width="1600" height="800" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 0.831"><img src="assets/mordant.jpeg" alt="Squares of fabric printed with leaves, drying on the grass" width="761" height="916" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 2"><img src="assets/IMG-20261127-WA0072.jpg" alt="Eco-printed fabric samples drying on the grass" width="1600" height="800" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.367"><img src="assets/collection/reunion-workshop-3.jpg" alt="A participant holding up a piece of fabric printed with leaves" width="1028" height="752" loading="lazy"></button>
         </div>
       </div>
     </section>
@@ -162,11 +160,11 @@
             <p>10% of our sales fund reforestation in Andasibe, where our team plants with local communities. We also dressed the Ocean Defenders film crew in Kivalo and told the stories of women leaders.</p>
           </div>
         </div>
-        <div class="photo-grid" data-lightbox style="--cols: 2">
-          <button type="button" class="media gallery-item"><img src="assets/reforest-kids.jpg" alt="Children holding seedlings on a hillside" width="720" height="576" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/reforest-plants.jpg" alt="Rows of young tree seedlings in a nursery" width="692" height="692" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/oceandefender.jpg" alt="A pirogue on a mangrove river in Kivalo" width="672" height="504" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/communautéBoanamary.jpeg" alt="Vatosoa Rakotondrazafy wearing the RAINFOREST collection" width="1200" height="1228" loading="lazy"></button>
+        <div class="photo-wall" data-lightbox style="--row: 35cqi">
+          <button type="button" class="media gallery-item" style="--ar: 1.25"><img src="assets/reforest-kids.jpg" alt="Children holding seedlings on a hillside" width="720" height="576" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1"><img src="assets/reforest-plants.jpg" alt="Rows of young tree seedlings in a nursery" width="692" height="692" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.333"><img src="assets/oceandefender.jpg" alt="A woman in a wax-print dress beside fishing nets in a coastal village" width="1600" height="1200" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.333"><img src="assets/communautéBoanamary.jpeg" alt="Women of the Boanamary community holding colourful wax-print bags" width="1600" height="1200" loading="lazy"></button>
         </div>
       </div>
     </section>
@@ -183,11 +181,11 @@
             <p>We dressed the jury of “Mode Éthique et Durable” with IFM Madagascar, walked A Runway for the Ocean on Ocean Day and held booths at Salon RSE and the International Fair of Madagascar.</p>
           </div>
         </div>
-        <div class="photo-grid" data-lightbox style="--cols: 2">
-          <button type="button" class="media gallery-item"><img src="assets/runway-cape.jpg" alt="The honorary cape designed by ConserFashion, displayed on stage" width="720" height="1080" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/runway-jury.jpg" alt="The jury and winners on stage, several wearing ConserFashion pieces" width="900" height="601" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/ocean-day.jpg" alt="A leader walking the red carpet at Ocean Day in a ConserFashion coat" width="657" height="985" loading="lazy"></button>
-          <button type="button" class="media gallery-item"><img src="assets/salon-rse.jpg" alt="Visitors at the ConserFashion booth at Salon RSE" width="726" height="545" loading="lazy"></button>
+        <div class="photo-wall" data-lightbox style="--row: 42cqi">
+          <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/runway-cape.jpg" alt="The honorary cape designed by ConserFashion, displayed on stage" width="720" height="1080" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.498"><img src="assets/runway-jury.jpg" alt="The jury and winners on stage, several wearing ConserFashion pieces" width="900" height="601" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/ocean-day.jpg" alt="A leader walking the red carpet at Ocean Day in a ConserFashion coat" width="657" height="985" loading="lazy"></button>
+          <button type="button" class="media gallery-item" style="--ar: 1.332"><img src="assets/salon-rse.jpg" alt="Visitors at the ConserFashion booth at Salon RSE" width="726" height="545" loading="lazy"></button>
         </div>
       </div>
     </section>
@@ -221,15 +219,6 @@
         <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
         <a href="#">LinkedIn · Conserfashion</a>
       </div>
-      <form class="footer-col newsletter" onsubmit="return false">
-        <h2>Stories from the leaders</h2>
-        <p>News from our workshops, collections and the people who protect nature.</p>
-        <label class="visually-hidden" for="nl-email">Email address</label>
-        <div class="field">
-          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
-          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
-        </div>
-      </form>
     </div>
     <div class="container footer-bottom">
       <p>© 2026 ConserFashion · Made in Madagascar</p>

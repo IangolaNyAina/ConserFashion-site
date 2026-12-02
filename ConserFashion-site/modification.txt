@@ -1,12 +1,11 @@
-Dans la section "avis" , si on peut voir la tenue des personnes ce serait favorables.
-Dans la parie "Collections" , le contenu dans "plant dyes" on doit enlever, et juste mettre ce qu'il y a dans accessories
-Et les photos en haut dans Projects et Collections ne sont pas nécessires , genre les photosau début là.
-Dans la collection Wear the Wild, il faut parler de la mise en valeur des espèces endemiques à Madagascar.
-Les photos au début des pages sont pas nécessaires.
-Tsy asiana read more eo amin'ilay team.
-Ny contenu an'ilay OUR IMPACT : 
-01. Reducing Textile Waste
-02. Protecting Biodiversity
-03. Empowering Local Communities
-04. Celebrating Conservation Leaders
-05. Supporting Forest Restoration , ireo dia tsy tokony atao mitovy be amin'ny ao amin'i pge d'accueil
+- Dans la section "avis" , on doit voir les vetements que les personnes qui ont donné les avis portent.
+- Dans la parie "Collections" , le contenu dans "plant dyes" on doit enlever, et juste mettre ce qu'il y a dans accessories
+- Et les photos en haut dans les pages Projects, Collections et les autres ne sont pas nécessires , les palettes de couleurs et  les photos en haut à droite en face du titre de page comme "Fashion in action".
+- Les photos dans tous le site doit etre ajuster pour que les vetements se voient bien (exemple: les 4 photos dans Textile upcycling dans project )
+- Dans la collection plant dyes, les contenues doivent etre celle qui sont dans cfwebsite.pdf
+- Dans la collection Wear the Wild, il faut parler de la mise en valeur des espèces endemiques à Madagascar, et utiliser les photos dans assets/collection/WearTheWild
+- Dans la collection wax, il faut parler de l'impression coloré des tissus, utiliser les photos dans assets/collection/LesKimonos-Wax
+- Dans la collection Accessoires, il faut parler valorisation des chuttes de tissus, et utiliser les photos dans assets/collection/Accessoires
+- les contenues de OUR IMPACT sont:  01. Reducing Textile Waste ,02. Protecting Biodiversity, 03. Empowering Local Communities, 04. Celebrating Conservation Leaders, 05. Supporting Forest Restoration, il faut que ce soit différent des contenues du page d'accueil et enlever les chiffres des stats au debuts 
+- Dans ressources, il faut utiliser les photos dans assets/PhotoGallery
+- Pour les videos, mettez des videos aléatoire sur internet et je remplacerai par mes videos apres, pour voir que les vieos marche bien

@@ -8,6 +8,9 @@
   <meta name="theme-color" content="#F7F0E6">
   <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
   <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
@@ -74,6 +77,15 @@
             <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
             <p>Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
             <p>Aenean lacinia bibendum nulla sed consectetur. Sed posuere consectetur est at lobortis. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Curabitur blandit tempus porttitor.</p>
+            <!-- YouTube video: a SAMPLE for now. To show your own, replace the video ID
+                 LXb3EKWsInQ in BOTH places below (the iframe and the link) with the ID of
+                 your video, the part after "watch?v=" in its YouTube address. -->
+            <figure class="video">
+              <div class="video-frame">
+                <iframe src="https://www.youtube-nocookie.com/embed/LXb3EKWsInQ" title="YouTube video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+              <figcaption><a href="https://www.youtube.com/watch?v=LXb3EKWsInQ" target="_blank" rel="noopener">Watch the video on YouTube</a></figcaption>
+            </figure>
             <h2>Lorem ipsum dolor sit amet</h2>
             <p>Etiam porta sem malesuada magna mollis euismod. Donec sed odio dui. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>
             <figure>
@@ -153,15 +165,6 @@
         <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
         <a href="#">LinkedIn · Conserfashion</a>
       </div>
-      <form class="footer-col newsletter" onsubmit="return false">
-        <h2>Stories from the leaders</h2>
-        <p>News from our workshops, collections and the people who protect nature.</p>
-        <label class="visually-hidden" for="nl-email">Email address</label>
-        <div class="field">
-          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
-          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
-        </div>
-      </form>
     </div>
     <div class="container footer-bottom">
       <p>© 2026 ConserFashion · Made in Madagascar</p>

@@ -4,10 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Collections · ConserFashion</title>
-  <meta name="description" content="Four limited collections made in Madagascar: plant dyes by Karine, Wear The Wild in upcycled denim, wax, and accessories with eco print.">
+  <meta name="description" content="Four limited collections made in Madagascar: plant dyes by Karine with eco print, Wear The Wild and Madagascar’s endemic species, colourful wax prints, and accessories made from fabric scraps.">
   <meta name="theme-color" content="#F7F0E6">
   <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
   <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
@@ -65,14 +68,7 @@
                 <svg class="scribble" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M156 10C70 6 8 28 9 62c1 36 86 50 168 46 80-4 115-28 111-56C284 22 214 8 136 14c-40 3-68 10-88 20"/></svg>
               </span>
             </h1>
-            <p class="body-lg page-hero-lede">Plant dyes, upcycled denim, wax offcuts and eco-printed raffia: four limited collections, made in Madagascar with local artisans.</p>
-          </div>
-          <!-- Moodboard collage: decorative photos and the swatches of the collections -->
-          <div class="collage" aria-hidden="true">
-            <img src="assets/wax-tote.jpg" alt="" width="756" height="756">
-            <img src="assets/collection/plant-dye-scarf.jpg" alt="" width="900" height="1600">
-            <img src="assets/patchwork-skirt.jpg" alt="" width="1200" height="800">
-            <ul class="swatches"><li style="--c: var(--sand)"></li><li style="--c: var(--stone)"></li><li style="--c: var(--olive)"></li><li style="--c: var(--plum)"></li><li style="--c: var(--sage)"></li></ul>
+            <p class="body-lg page-hero-lede">Eco print with plants, upcycled jackets that wear Madagascar’s wildlife, colourful wax prints and accessories made from fabric scraps: four limited collections, made in Madagascar with local artisans.</p>
           </div>
         </div>
       </div>
@@ -81,112 +77,40 @@
     <!-- ============ COLLECTIONS ============
          One collection at a time: the tabs show the chosen one (script at
          the end of the page), and the address can open one (#wax).
-         Add photos to a .photo-grid freely: --cols sets the columns, --pos
-         on an image moves its square crop. -->
+         Photos: the resized copies in each folder's web/ subfolder, shown in
+         series that each share one background; more than 10 per collection
+         when the folder has them.
+         .photo-grid: --cols columns of --ratio cells, --pos moves a crop.
+         .photo-wall: every photo whole; --ar is its width / height. -->
     <section class="section section-compact paper-deep">
       <div class="container">
         <div class="collection-tabs" role="tablist" aria-label="Collections">
           <button type="button" class="collection-tab" role="tab" id="tab-karine" aria-controls="karine" aria-selected="true">
-            <img src="assets/collection/plant-dye-scarf.jpg" alt="" width="900" height="1600">
+            <img src="assets/collection/result-1.webp" alt="" width="382" height="654">
             <span><span class="collection-tab-num">01</span>Plant dyes by Karine</span>
           </button>
           <button type="button" class="collection-tab" role="tab" id="tab-wear-the-wild" aria-controls="wear-the-wild" aria-selected="false" tabindex="-1">
-            <img src="assets/denim-jacket.jpg" alt="" width="1000" height="1500">
+            <img src="assets/collection/WearTheWild/web/pxl_20261010_095355751.mp.jpg" alt="" width="900" height="1600" style="object-position: 50% 72%">
             <span><span class="collection-tab-num">02</span>Wear The Wild</span>
           </button>
           <button type="button" class="collection-tab" role="tab" id="tab-wax" aria-controls="wax" aria-selected="false" tabindex="-1">
-            <img src="assets/wax-tote.jpg" alt="" width="756" height="756">
+            <img src="assets/collection/LesKimonos-Wax/web/dscf0674.jpg" alt="" width="1132" height="1600" style="object-position: 50% 35%">
             <span><span class="collection-tab-num">03</span>Wax</span>
           </button>
           <button type="button" class="collection-tab" role="tab" id="tab-accessories" aria-controls="accessories" aria-selected="false" tabindex="-1">
-            <img src="assets/collection/result-3.jpg" alt="" width="605" height="807">
+            <img src="assets/collection/Accessoires/web/pxl_20250417_084130333.jpg" alt="" width="1600" height="1205">
             <span><span class="collection-tab-num">04</span>Accessories</span>
           </button>
         </div>
 
-        <!-- 01 · Plant dyes by Karine -->
-        <div class="collection-panel" role="tabpanel" id="karine" aria-labelledby="tab-karine">
-          <div class="collection">
-            <div class="collection-copy">
-              <span class="chapter-num" aria-hidden="true">01</span>
-              <div class="collection-title">
-                <p class="eyebrow">Plant dyes</p>
-                <h2 class="h2">Plant dyes by Karine</h2>
-              </div>
-              <div class="collection-text">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet.</p>
-                <p>Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum.</p>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
-              </div>
-            </div>
-            <div class="photo-grid" data-lightbox style="--cols: 4; --ratio: 1">
-              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-group.jpg" alt="Workshop participants holding up their plant-dyed fabrics in a garden" width="1600" height="900" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-scarf.jpg" alt="A long scarf printed with purple petals and yellow leaves" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img style="--pos: 50% 68%" src="assets/collection/plant-dye-bath.jpg" alt="A woman dipping fabric into a natural dye bath" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img style="--pos: 50% 60%" src="assets/collection/plant-dye-mordant.jpg" alt="Hands painting natural mordant paste onto white fabric" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-leaves.jpg" alt="Leaves laid out on a length of white fabric before dyeing" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-print.jpg" alt="Fabric printed with leaves and flowers, hanging on a curtain" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img style="--pos: 50% 60%" src="assets/collection/plant-dye-samples.jpg" alt="Plant-dyed fabric samples drying on a table among leaves" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img style="--pos: 50% 70%" src="assets/collection/plant-dye-grass.jpg" alt="A plant-printed fabric laid out to dry on the grass" width="900" height="1600" loading="lazy"></button>
-            </div>
-          </div>
-        </div>
-
-        <!-- 02 · Wear The Wild -->
-        <div class="collection-panel" role="tabpanel" id="wear-the-wild" aria-labelledby="tab-wear-the-wild" hidden>
-          <div class="collection">
-            <div class="collection-copy">
-              <span class="chapter-num" aria-hidden="true">02</span>
-              <div class="collection-title">
-                <p class="eyebrow">Upcycled denim &amp; fabric scraps</p>
-                <h2 class="h2">Wear The Wild</h2>
-              </div>
-              <div class="collection-text">
-                <p>Second-hand jeans and fabric scraps, cut and pieced together into jackets, skirts and bags: no two pieces are alike.</p>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
-                <p>Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
-              </div>
-            </div>
-            <div class="photo-grid" data-lightbox style="--cols: 3; --ratio: 1">
-              <button type="button" class="media gallery-item"><img src="assets/denim-jacket.jpg" alt="A denim jacket with a collar and pocket made from printed fabric scraps" width="1000" height="1500" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img src="assets/patchwork-skirt.jpg" alt="A patchwork skirt made from denim and wax-print offcuts" width="1200" height="800" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img style="--pos: 55% 50%" src="assets/backpack.jpg" alt="A woman wearing a patchwork backpack made from fabric scraps" width="1200" height="919" loading="lazy"></button>
-            </div>
-          </div>
-        </div>
-
-        <!-- 03 · Wax -->
-        <div class="collection-panel" role="tabpanel" id="wax" aria-labelledby="tab-wax" hidden>
-          <div class="collection">
-            <div class="collection-copy">
-              <span class="chapter-num" aria-hidden="true">03</span>
-              <div class="collection-title">
-                <p class="eyebrow">Wax prints</p>
-                <h2 class="h2">Wax</h2>
-              </div>
-              <div class="collection-text">
-                <p>Bold wax prints, down to the smallest offcut: tote bags, earrings and details that bring colour to every outfit.</p>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
-                <p>Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
-              </div>
-            </div>
-            <div class="photo-grid" data-lightbox style="--cols: 4; --ratio: 1">
-              <button type="button" class="media gallery-item"><img src="assets/wax-tote.jpg" alt="A tote bag sewn from wax-print fabric offcuts" width="756" height="756" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img src="assets/collection/earrings-cubes.jpg" alt="Earrings made of small wax-print cubes and wooden beads" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img style="--pos: 50% 55%" src="assets/collection/earrings-hoops.jpg" alt="Hoop earrings covered in yellow and blue wax print" width="900" height="1600" loading="lazy"></button>
-              <button type="button" class="media gallery-item"><img style="--pos: 50% 62%" src="assets/collection/earrings-drops.jpg" alt="Triangle earrings in black, white and blue printed fabric" width="900" height="1600" loading="lazy"></button>
-            </div>
-          </div>
-        </div>
-
-        <!-- 04 · Accessories: the whole notebook of assets/Cf website (1).pdf,
+        <!-- 01 · Plant dyes by Karine: the whole notebook of assets/Cf website (1).pdf,
              three spreads of two pages, in the order of the PDF -->
-        <div class="collection-panel" role="tabpanel" id="accessories" aria-labelledby="tab-accessories" hidden>
+        <div class="collection-panel" role="tabpanel" id="karine" aria-labelledby="tab-karine">
           <div class="notebook" data-lightbox>
             <div class="notebook-page">
               <div class="notebook-card" style="--r: -1deg">
-                <span class="activity-num">04</span>
-                <h2 class="h2">Accessories collection with eco print</h2>
+                <span class="activity-num">01</span>
+                <h2 class="h2">Plant dyes collection with eco print</h2>
                 <p>We use eco print to make a unique design for our products and garments.</p>
               </div>
               <div class="notebook-card notebook-card-white" style="--r: 1.5deg">
@@ -241,6 +165,174 @@
             </div>
           </div>
         </div>
+
+        <!-- 02 · Wear The Wild: photos of assets/collection/WearTheWild, whole (9:16) -->
+        <div class="collection-panel" role="tabpanel" id="wear-the-wild" aria-labelledby="tab-wear-the-wild" hidden>
+          <div class="collection">
+            <div class="collection-copy">
+              <span class="chapter-num" aria-hidden="true">02</span>
+              <div class="collection-title">
+                <p class="eyebrow">Madagascar’s endemic species</p>
+                <h2 class="h2">Wear The Wild</h2>
+              </div>
+              <div class="collection-text">
+                <p>Jackets that carry Madagascar’s wildlife on their backs: each piece is embroidered with an animal or a plant of the island, under its Malagasy name.</p>
+                <p>Most of the plants and animals of Madagascar live nowhere else on Earth. Endrigna, the indri, the largest of the lemurs, is only found in the rainforests of the east of the island. Around it are Trozona the whale, Fano the sea turtle and Honko the mangrove: the forests and coasts that ConserFashion works to protect.</p>
+                <p>The jackets are made from second-hand jeans and fabric scraps, so no two are alike. Worn in town, at a meeting or on a stage, each one starts a conversation about the species that make Madagascar unique, and why they need protecting.</p>
+              </div>
+            </div>
+            <!-- All 9 photos of assets/collection/WearTheWild, in series of one background
+                 (the salon room, the garden, the courtyard); every photo has the same size
+                 and the series sit side by side when they fit. -->
+            <div class="photo-series-inline" data-lightbox>
+              <div>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261010_095355751.mp.jpg" alt="The back of a black denim jacket embroidered in red with an indri and its Malagasy name, Endrigna" width="900" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261010_095520571.mp.jpg" alt="A woman from behind in a light denim jacket embroidered with a green indri" width="900" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261010_095604730.mp.jpg" alt="A woman in a denim jacket pieced together with yellow wax-print panels" width="900" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261010_100228344.mp.jpg" alt="A man in a pale denim jacket embroidered with a whale, beside a whale tapestry" width="900" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261010_100303897.mp.jpg" alt="Close-up of a whale embroidered on denim with its Malagasy name, Trozona" width="900" height="1600" loading="lazy"></button>
+              </div>
+              <div>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261015_070927367.mp.jpg" alt="A woman in a teal and wax-print bomber jacket in a flowering garden" width="900" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261015_071008567.mp.jpg" alt="The back of the teal bomber jacket, embroidered with a sea turtle, Fano" width="900" height="1600" loading="lazy"></button>
+              </div>
+              <div>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261015_065955413.mp.jpg" alt="The back of a patchwork bomber jacket embroidered with a mangrove tree, Honko" width="900" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/WearTheWild/web/pxl_20261015_070008512.mp.jpg" alt="A woman wearing the Honko bomber jacket, pieced from wax-print scraps" width="900" height="1600" loading="lazy"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 · Wax: photos of assets/collection/LesKimonos-Wax -->
+        <div class="collection-panel" role="tabpanel" id="wax" aria-labelledby="tab-wax" hidden>
+          <div class="collection">
+            <div class="collection-copy">
+              <span class="chapter-num" aria-hidden="true">03</span>
+              <div class="collection-title">
+                <p class="eyebrow">Colourful printed fabrics</p>
+                <h2 class="h2">Wax</h2>
+              </div>
+              <div class="collection-text">
+                <p>Wax is colour first: bold motifs printed on cotton in shades that never go unnoticed. We cut them into kimonos, long coats, jackets and dresses.</p>
+                <p>The fabric owes its name to the way it is printed. Wax is laid on the cotton to hold back the dye, the fabric goes into the dye bath, then new colours are printed over it. The wax cracks along the way and leaves fine veins of colour, so no two lengths are exactly alike.</p>
+                <p>Mixed and matched print by print, each piece is unique: a kimono that brings life to a suit-and-tie meeting, a coat made for the runway, a jacket for every day.</p>
+              </div>
+            </div>
+            <!-- Photos in series: each series shares one background.
+                 The photos with other backgrounds wait in the comments below. -->
+            <div class="photo-series" data-lightbox>
+              <!-- The garden -->
+              <div class="photo-wall" style="--row: 22cqi; --row-sm: 45cqi">
+                <button type="button" class="media gallery-item" style="--ar: 1"><img src="assets/collection/LesKimonos-Wax/web/c1.jpg" alt="A man in a long wax-print coat with a mustard yellow lapel" width="1080" height="1080" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.615"><img src="assets/collection/LesKimonos-Wax/web/dscf0289-copie.jpg" alt="A man in a royal blue suit with blue and white wax-print panels" width="984" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1"><img src="assets/collection/LesKimonos-Wax/web/c3.jpg" alt="Four young people in white tops and dresses with wax-print panels" width="1080" height="1080" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1.5"><img src="assets/collection/LesKimonos-Wax/web/dscf0117.jpg" alt="A man in a blue and yellow wax-print jacket in a garden" width="1600" height="1067" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1"><img src="assets/collection/LesKimonos-Wax/web/c4.jpg" alt="A woman twirling in a long wax-print dress" width="1080" height="1080" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.708"><img src="assets/collection/LesKimonos-Wax/web/dscf0674.jpg" alt="A woman in a long yellow and red wax-print coat in a garden" width="1132" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1.272"><img src="assets/collection/LesKimonos-Wax/web/dscf0484.jpg" alt="A bearded man in a blue zip jacket with yellow wax-print sleeves" width="1600" height="1258" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1"><img src="assets/collection/LesKimonos-Wax/web/c2.jpg" alt="A woman in a beige waistcoat and shorts with wax-print details" width="1080" height="1080" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1"><img src="assets/collection/LesKimonos-Wax/web/c5.jpg" alt="A woman twirling in a pink wax-print dress" width="1080" height="1080" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1.196"><img src="assets/collection/LesKimonos-Wax/web/dscf0525.jpg" alt="A woman in a black jacket with yellow wax-print panels" width="1600" height="1338" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.613"><img src="assets/collection/LesKimonos-Wax/web/dscf0671.jpg" alt="The back of a wax-print jacket with mustard yellow sides" width="981" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1.11"><img src="assets/collection/LesKimonos-Wax/web/dscf0664.jpg" alt="A navy bomber jacket with blue and white wax-print sleeves" width="1600" height="1441" loading="lazy"></button>
+              </div>
+              <!-- City streets -->
+              <div class="photo-wall" style="--row: 21cqi; --row-sm: 45cqi">
+                <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-3.jpg" alt="A patchwork wax-print coat seen from behind, in a city street" width="1067" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-10-1.jpg" alt="Two women in wax-print kimonos on a city street" width="1067" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.838"><img src="assets/collection/LesKimonos-Wax/web/conserfashion.jpg" alt="A woman in a black floral wax-print kimono among skyscrapers" width="1341" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-26-1.jpg" alt="A woman in a dark floral wax-print kimono by a shop window" width="1067" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-27.jpg" alt="Two women in wax-print jackets in a city square" width="1067" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-6.jpg" alt="A wax-print kimono with a pink belt, seen from behind by a railing" width="1067" height="1600" loading="lazy"></button>
+              </div>
+              <!-- The autumn park -->
+              <div class="photo-wall" style="--row: 21cqi; --row-sm: 45cqi">
+                <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/collection/LesKimonos-Wax/web/19-img_7492.jpg" alt="A long cream coat printed with red and black wax circles, over a knitted dress" width="1067" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.625"><img src="assets/collection/LesKimonos-Wax/web/28-img_7528.jpg" alt="A woman in a pink wax-print kimono belted at the waist, on an autumn path" width="1000" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 1.436"><img src="assets/collection/LesKimonos-Wax/web/38-img_7682.jpg" alt="Four women walking down an autumn path in wax-print coats" width="1600" height="1114" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.665"><img src="assets/collection/LesKimonos-Wax/web/32-img_7560.jpg" alt="A long blue wax-print kimono with a contrasting blue trim" width="1064" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--ar: 0.667"><img src="assets/collection/LesKimonos-Wax/web/5-img_7464.jpg" alt="A purple and teal galaxy-print kimono over a white top" width="1067" height="1600" loading="lazy"></button>
+              </div>
+            </div>
+            <!-- Park in spring (3 photos):
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-31-1.jpg" alt="A woman in a pink wax-print kimono, leaning against a tree" width="1066" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-34.jpg" alt="A woman in an orange wax-print bomber jacket in a park" width="1067" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/conserfashion-36-3.jpg" alt="Two women, one in a pink wax-print kimono and matching trousers" width="1067" height="1600" loading="lazy"></button>
+            -->
+            <!-- Dark wooden wall (3 photos):
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/pxl_20250812_084003538.portrait.jpg" alt="A man in a red jacket with a printed panel down the front" width="1205" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/pxl_20250812_084005879.portrait.jpg" alt="A man in a red jacket with a printed panel, hands in his pockets" width="1205" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/pxl_20250812_084546215.portrait.jpg" alt="A man in a beige jacket with a printed front panel" width="1205" height="1600" loading="lazy"></button>
+            -->
+            <!-- Tall ship (2 photos):
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/img_5319.jpg" alt="A man in a wax-print shirt in front of a tall ship" width="1200" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/whatsapp-image-2025-10-01-16.55.55_6afcb829.jpg" alt="A man in a white shirt with wax-print trims in front of a tall ship" width="1309" height="1600" loading="lazy"></button>
+            -->
+            <!-- One photo each (sea, another garden, close-up):
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/whatsapp-image-2025-10-01-16.53.54_09104024.jpg" alt="A woman in a brown and white printed jacket by the sea" width="960" height="1280" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/whatsapp-image-2025-10-01-16.53.53_ca6553d8.jpg" alt="A man in a blue jacket with printed panels in a garden" width="1200" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/LesKimonos-Wax/web/dscf0291.jpg" alt="Close-up of blue and white wax-print panels on a royal blue jacket" width="1138" height="1600" loading="lazy"></button>
+            -->
+          </div>
+        </div>
+
+        <!-- 04 · Accessories: photos of assets/collection/Accessoires -->
+        <div class="collection-panel" role="tabpanel" id="accessories" aria-labelledby="tab-accessories" hidden>
+          <div class="collection">
+            <div class="collection-copy">
+              <span class="chapter-num" aria-hidden="true">04</span>
+              <div class="collection-title">
+                <p class="eyebrow">Fabric scraps, given a new value</p>
+                <h2 class="h2">Accessories</h2>
+              </div>
+              <div class="collection-text">
+                <p>Our accessories give fabric scraps a second life: the offcuts left over from cutting our garments become tote bags, laptop sleeves, pouches, scrunchies and pins.</p>
+                <p>Wax prints are far too beautiful to end up in the bin. Every scrap is kept, then matched with others by colour and pattern, so no two accessories are alike, and each one keeps a little more fabric out of the waste.</p>
+                <p>Small, practical and colourful, they are an easy first step into slow fashion, and a way to carry a piece of Madagascar every day.</p>
+              </div>
+            </div>
+            <!-- Photos in series: each series shares one background.
+                 The photos with other backgrounds wait in the comments below. -->
+            <div class="photo-series" data-lightbox>
+              <!-- Pouches on the white tablecloth, in the garden -->
+              <div class="photo-grid" style="--cols: 3; --ratio: 4 / 3">
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_083957640.jpg" alt="Close-up of the red and black swirling wax-print pouch" width="1600" height="1205" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_084033599.jpg" alt="A black pouch with dotted wax-print waves" width="1600" height="1205" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_084102073.jpg" alt="A purple pouch with a lattice wax print" width="1600" height="1205" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_084130333.jpg" alt="A pouch in pink and yellow flower wax print" width="1600" height="1205" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_084230317.jpg" alt="A red pouch printed with large yellow flowers" width="1600" height="1205" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_084306748.jpg" alt="A blue and red pouch in dotted wax print" width="1600" height="1205" loading="lazy"></button>
+              </div>
+              <!-- Laptop sleeves on the white tablecloth -->
+              <div class="photo-grid" style="--cols: 4; --ratio: 3 / 4">
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_075931882.portrait.jpg" alt="An orange wax-print laptop sleeve with a zip" width="1205" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_080221279.portrait.jpg" alt="A laptop sleeve in red and black wax print with a portrait motif" width="1205" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_080317080.portrait.jpg" alt="A laptop sleeve in bright geometric wax print" width="1205" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/whatsapp-image-2025-04-17-11.13.11_fd0b2715.jpg" alt="The orange wax-print laptop sleeve, seen whole" width="963" height="1280" loading="lazy"></button>
+              </div>
+              <!-- Tote bags in front of the hedge (square crops, --pos keeps the bag) -->
+              <div class="photo-grid" style="--cols: 3; --ratio: 1">
+                <button type="button" class="media gallery-item" style="--pos: 50% 72%"><img src="assets/collection/Accessoires/web/pxl_20250417_073530525.jpg" alt="A blue tote bag with a wax-print band and a bow, held up in a garden" width="1205" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--pos: 50% 72%"><img src="assets/collection/Accessoires/web/pxl_20250417_073550976.jpg" alt="A linen tote bag with a wax-print portrait of a woman in a headwrap" width="1205" height="1600" loading="lazy"></button>
+                <button type="button" class="media gallery-item" style="--pos: 50% 72%"><img src="assets/collection/Accessoires/web/pxl_20250417_074307554.jpg" alt="A patchwork tote bag in red, green and yellow wax prints" width="1205" height="1600" loading="lazy"></button>
+              </div>
+            </div>
+            <!-- Earrings, worn (backgrounds all different):
+              <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250424_074710489.mp.jpg" alt="An earring with a green tree pendant" width="1205" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250424_082126387.portrait.jpg" alt="A woman wearing silver hoop earrings" width="1205" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250424_130257131.portrait.jpg" alt="Silver elephant earrings and a printed fabric scrunchie" width="1205" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250424_131230208.portrait.original.jpg" alt="An elephant earring with a wooden bead" width="1205" height="1600" loading="lazy"></button>
+            -->
+            <!-- On slate (2 photos):
+              <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250424_131423906.jpg" alt="Pins covered in wax print, on their cards" width="1205" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/whatsapp-image-2025-04-17-11.13.17_880eace5.jpg" alt="A tote bag in blue and white wax print" width="963" height="1280" loading="lazy"></button>
+            -->
+            <!-- Same pouch as the first one, from further away:
+              <button type="button" class="media gallery-item"><img src="assets/collection/Accessoires/web/pxl_20250417_083936199.jpg" alt="A pouch in red and black swirling wax print, on a table in a garden" width="1600" height="1205" loading="lazy"></button>
+            -->
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -273,15 +365,6 @@
         <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
         <a href="#">LinkedIn · Conserfashion</a>
       </div>
-      <form class="footer-col newsletter" onsubmit="return false">
-        <h2>Stories from the leaders</h2>
-        <p>News from our workshops, collections and the people who protect nature.</p>
-        <label class="visually-hidden" for="nl-email">Email address</label>
-        <div class="field">
-          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
-          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
-        </div>
-      </form>
     </div>
     <div class="container footer-bottom">
       <p>© 2026 ConserFashion · Made in Madagascar</p>
