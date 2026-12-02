@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collections · ConserFashion</title>
+  <meta name="description" content="Four limited collections made in Madagascar: plant dyes by Karine, Wear The Wild in upcycled denim, wax, and accessories with eco print.">
+  <meta name="theme-color" content="#F7F0E6">
+  <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
+  <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="fr.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="nav.js" defer></script>
+  <script src="lightbox.js" defer></script>
+  <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ConserFashion — home">
+        <img src="assets/logo-maroon.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <div class="nav-item has-sub">
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="sub-who">Who we are<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></button>
+          <div class="sub-menu" id="sub-who">
+            <div class="sub-menu-inner">
+              <a href="index.html#mission"><strong>Mission</strong><span>Our vision, mission and objectives</span></a>
+              <a href="team.html"><strong>Team</strong><span>The people behind ConserFashion</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="projects.html">Projects</a>
+        <a href="collections.html" aria-current="page">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Get in touch</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero paper" aria-labelledby="page-title">
+      <div class="container">
+        <div class="hero-board">
+          <div class="hero-board-copy">
+            <h1 id="page-title" class="page-title">Collections made by
+              <span class="circled">hand
+                <svg class="scribble" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M156 10C70 6 8 28 9 62c1 36 86 50 168 46 80-4 115-28 111-56C284 22 214 8 136 14c-40 3-68 10-88 20"/></svg>
+              </span>
+            </h1>
+            <p class="body-lg page-hero-lede">Plant dyes, upcycled denim, wax offcuts and eco-printed raffia: four limited collections, made in Madagascar with local artisans.</p>
+          </div>
+          <!-- Moodboard collage: decorative photos and the swatches of the collections -->
+          <div class="collage" aria-hidden="true">
+            <img src="assets/wax-tote.jpg" alt="" width="756" height="756">
+            <img src="assets/collection/plant-dye-scarf.jpg" alt="" width="900" height="1600">
+            <img src="assets/patchwork-skirt.jpg" alt="" width="1200" height="800">
+            <ul class="swatches"><li style="--c: var(--sand)"></li><li style="--c: var(--stone)"></li><li style="--c: var(--olive)"></li><li style="--c: var(--plum)"></li><li style="--c: var(--sage)"></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTIONS ============
+         One collection at a time: the tabs show the chosen one (script at
+         the end of the page), and the address can open one (#wax).
+         Add photos to a .photo-grid freely: --cols sets the columns, --pos
+         on an image moves its square crop. -->
+    <section class="section section-compact paper-deep">
+      <div class="container">
+        <div class="collection-tabs" role="tablist" aria-label="Collections">
+          <button type="button" class="collection-tab" role="tab" id="tab-karine" aria-controls="karine" aria-selected="true">
+            <img src="assets/collection/plant-dye-scarf.jpg" alt="" width="900" height="1600">
+            <span><span class="collection-tab-num">01</span>Plant dyes by Karine</span>
+          </button>
+          <button type="button" class="collection-tab" role="tab" id="tab-wear-the-wild" aria-controls="wear-the-wild" aria-selected="false" tabindex="-1">
+            <img src="assets/denim-jacket.jpg" alt="" width="1000" height="1500">
+            <span><span class="collection-tab-num">02</span>Wear The Wild</span>
+          </button>
+          <button type="button" class="collection-tab" role="tab" id="tab-wax" aria-controls="wax" aria-selected="false" tabindex="-1">
+            <img src="assets/wax-tote.jpg" alt="" width="756" height="756">
+            <span><span class="collection-tab-num">03</span>Wax</span>
+          </button>
+          <button type="button" class="collection-tab" role="tab" id="tab-accessories" aria-controls="accessories" aria-selected="false" tabindex="-1">
+            <img src="assets/collection/result-3.jpg" alt="" width="605" height="807">
+            <span><span class="collection-tab-num">04</span>Accessories</span>
+          </button>
+        </div>
+
+        <!-- 01 · Plant dyes by Karine -->
+        <div class="collection-panel" role="tabpanel" id="karine" aria-labelledby="tab-karine">
+          <div class="collection">
+            <div class="collection-copy">
+              <span class="chapter-num" aria-hidden="true">01</span>
+              <div class="collection-title">
+                <p class="eyebrow">Plant dyes</p>
+                <h2 class="h2">Plant dyes by Karine</h2>
+              </div>
+              <div class="collection-text">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet.</p>
+                <p>Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+              </div>
+            </div>
+            <div class="photo-grid" data-lightbox style="--cols: 4; --ratio: 1">
+              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-group.jpg" alt="Workshop participants holding up their plant-dyed fabrics in a garden" width="1600" height="900" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-scarf.jpg" alt="A long scarf printed with purple petals and yellow leaves" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img style="--pos: 50% 68%" src="assets/collection/plant-dye-bath.jpg" alt="A woman dipping fabric into a natural dye bath" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img style="--pos: 50% 60%" src="assets/collection/plant-dye-mordant.jpg" alt="Hands painting natural mordant paste onto white fabric" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-leaves.jpg" alt="Leaves laid out on a length of white fabric before dyeing" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/plant-dye-print.jpg" alt="Fabric printed with leaves and flowers, hanging on a curtain" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img style="--pos: 50% 60%" src="assets/collection/plant-dye-samples.jpg" alt="Plant-dyed fabric samples drying on a table among leaves" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img style="--pos: 50% 70%" src="assets/collection/plant-dye-grass.jpg" alt="A plant-printed fabric laid out to dry on the grass" width="900" height="1600" loading="lazy"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02 · Wear The Wild -->
+        <div class="collection-panel" role="tabpanel" id="wear-the-wild" aria-labelledby="tab-wear-the-wild" hidden>
+          <div class="collection">
+            <div class="collection-copy">
+              <span class="chapter-num" aria-hidden="true">02</span>
+              <div class="collection-title">
+                <p class="eyebrow">Upcycled denim &amp; fabric scraps</p>
+                <h2 class="h2">Wear The Wild</h2>
+              </div>
+              <div class="collection-text">
+                <p>Second-hand jeans and fabric scraps, cut and pieced together into jackets, skirts and bags: no two pieces are alike.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+                <p>Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
+              </div>
+            </div>
+            <div class="photo-grid" data-lightbox style="--cols: 3; --ratio: 1">
+              <button type="button" class="media gallery-item"><img src="assets/denim-jacket.jpg" alt="A denim jacket with a collar and pocket made from printed fabric scraps" width="1000" height="1500" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/patchwork-skirt.jpg" alt="A patchwork skirt made from denim and wax-print offcuts" width="1200" height="800" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img style="--pos: 55% 50%" src="assets/backpack.jpg" alt="A woman wearing a patchwork backpack made from fabric scraps" width="1200" height="919" loading="lazy"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 · Wax -->
+        <div class="collection-panel" role="tabpanel" id="wax" aria-labelledby="tab-wax" hidden>
+          <div class="collection">
+            <div class="collection-copy">
+              <span class="chapter-num" aria-hidden="true">03</span>
+              <div class="collection-title">
+                <p class="eyebrow">Wax prints</p>
+                <h2 class="h2">Wax</h2>
+              </div>
+              <div class="collection-text">
+                <p>Bold wax prints, down to the smallest offcut: tote bags, earrings and details that bring colour to every outfit.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+                <p>Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
+              </div>
+            </div>
+            <div class="photo-grid" data-lightbox style="--cols: 4; --ratio: 1">
+              <button type="button" class="media gallery-item"><img src="assets/wax-tote.jpg" alt="A tote bag sewn from wax-print fabric offcuts" width="756" height="756" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img src="assets/collection/earrings-cubes.jpg" alt="Earrings made of small wax-print cubes and wooden beads" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img style="--pos: 50% 55%" src="assets/collection/earrings-hoops.jpg" alt="Hoop earrings covered in yellow and blue wax print" width="900" height="1600" loading="lazy"></button>
+              <button type="button" class="media gallery-item"><img style="--pos: 50% 62%" src="assets/collection/earrings-drops.jpg" alt="Triangle earrings in black, white and blue printed fabric" width="900" height="1600" loading="lazy"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04 · Accessories: the whole notebook of assets/Cf website (1).pdf,
+             three spreads of two pages, in the order of the PDF -->
+        <div class="collection-panel" role="tabpanel" id="accessories" aria-labelledby="tab-accessories" hidden>
+          <div class="notebook" data-lightbox>
+            <div class="notebook-page">
+              <div class="notebook-card" style="--r: -1deg">
+                <span class="activity-num">04</span>
+                <h2 class="h2">Accessories collection with eco print</h2>
+                <p>We use eco print to make a unique design for our products and garments.</p>
+              </div>
+              <div class="notebook-card notebook-card-white" style="--r: 1.5deg">
+                <p>For the materials, we use natural flowers and leaves. For the chemical composition, we use iron sulfate.</p>
+              </div>
+              <img class="notebook-deco" src="assets/collection/deco-flower-stem.webp" alt="" width="171" height="199" style="left: -3%; bottom: 4%; z-index: 0; width: clamp(80px, 22%, 130px)" loading="lazy">
+            </div>
+            <div class="notebook-page">
+              <div class="notebook-card notebook-card-note" style="--r: 2deg">
+                <p>Our ongoing project of this month: a pouch bag made of raffia with the eco print on.</p>
+              </div>
+              <img class="notebook-deco" src="assets/collection/deco-leaf.webp" alt="" width="193" height="340" style="right: 4%; top: 2%; width: clamp(56px, 15%, 92px)" loading="lazy">
+              <img class="notebook-deco" src="assets/collection/deco-flower-pink.webp" alt="" width="346" height="329" style="right: 15%; top: 14%; width: clamp(72px, 20%, 124px)" loading="lazy">
+              <img class="notebook-deco" src="assets/collection/deco-flower-white.webp" alt="" width="300" height="305" style="right: 0; top: 26%; width: clamp(80px, 24%, 140px)" loading="lazy">
+              <p class="notebook-label">Sketch</p>
+              <button type="button" class="gallery-item cutout notebook-sketch"><img src="assets/collection/pouch-sketch.webp" alt="Sketch of the raffia pouch with its woven pattern and zip" width="391" height="198" loading="lazy"></button>
+            </div>
+            <div class="notebook-page">
+              <p class="notebook-label">Materials</p>
+              <div class="notebook-materials">
+                <figure><button type="button" class="gallery-item cutout" style="--r: -3deg"><img src="assets/collection/raffia.webp" alt="A woven raffia swatch" width="316" height="487" loading="lazy"></button><figcaption>Raffia</figcaption></figure>
+                <figure><button type="button" class="gallery-item cutout" style="--r: 2deg"><img src="assets/collection/soug.webp" alt="A square of plain white soug fabric" width="402" height="419" loading="lazy"></button><figcaption>Soug</figcaption></figure>
+              </div>
+            </div>
+            <div class="notebook-page">
+              <p class="notebook-label">Workshop</p>
+              <div class="photo-wall" style="--row: 35cqi">
+                <button type="button" class="gallery-item polaroid" style="--ar: 1.346; --r: -2deg"><img src="assets/collection/reunion-workshop-2.jpg" alt="Hands arranging leaves and petals on white fabric" width="886" height="658" loading="lazy"></button>
+                <button type="button" class="gallery-item polaroid" style="--ar: 1.367; --r: 1.5deg"><img src="assets/collection/reunion-workshop-3.jpg" alt="A participant holding up a piece of fabric printed with leaves" width="1028" height="752" loading="lazy"></button>
+                <button type="button" class="gallery-item polaroid" style="--ar: 1.367; --r: -1deg"><img src="assets/collection/reunion-workshop-1.jpg" alt="Participants laying leaves on fabric around a workshop table" width="1028" height="752" loading="lazy"></button>
+              </div>
+            </div>
+            <div class="notebook-page">
+              <p class="notebook-label">Process</p>
+              <div class="photo-wall" style="--row: 31cqi">
+                <button type="button" class="gallery-item cutout" style="--ar: 1.481; --r: -1.5deg"><img src="assets/collection/process-leaves-1.webp" alt="Dark red leaves laid out on white fabric" width="807" height="545" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 1.573; --r: 1deg"><img src="assets/collection/process-leaves-2.webp" alt="Rows of long green leaves laid out on fabric" width="807" height="513" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 0.75; --r: 1.5deg"><img src="assets/collection/process-leaves-3.jpg" alt="Small yellow and green leaves arranged on fabric" width="605" height="807" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 0.788; --r: -2deg"><img src="assets/collection/steamed-method.webp" alt="Bundles of rolled fabric tied with string, stacked in a steaming pot" width="605" height="768" loading="lazy"><span class="notebook-tag">Steamed method</span></button>
+              </div>
+            </div>
+            <div class="notebook-page">
+              <p class="notebook-label">Final result</p>
+              <div class="photo-wall" style="--row: 32cqi">
+                <button type="button" class="gallery-item cutout" style="--ar: 1.793"><img src="assets/collection/result-2.webp" alt="Eco print of large green-grey leaves among blue flower prints" width="807" height="450" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 0.584"><img src="assets/collection/result-1.webp" alt="Eco print of purple petals and yellow fern leaves" width="382" height="654" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 0.75"><img src="assets/collection/result-3.jpg" alt="Eco print of rust-coloured flowers on a speckled blue background" width="605" height="807" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 0.595"><img src="assets/collection/result-4.webp" alt="Eco print of green leaves and rust petals on white fabric" width="480" height="807" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 0.742"><img src="assets/collection/result-5.webp" alt="Eco print of grey and blue round leaves" width="599" height="807" loading="lazy"></button>
+                <button type="button" class="gallery-item cutout" style="--ar: 0.75"><img src="assets/collection/result-6.jpg" alt="Eco print of yellow-green fern leaves" width="605" height="807" loading="lazy"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-cream.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+        <p>A slow fashion approach to education and awareness for nature conservation.</p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h2>Explore</h2>
+        <a href="index.html#about">Who we are</a>
+        <a href="index.html#mission">Mission</a>
+        <a href="team.html">Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="collections.html">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="ressources.html#blog">Blog</a>
+        <a href="index.html#partners">Partners</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <a href="mailto:communication@conserfashion.com">communication@conserfashion.com</a>
+        <a href="tel:+261388254867">+261 38 82 548 67</a>
+        <a href="#">Instagram · @conserfashion.mg</a>
+        <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
+        <a href="#">LinkedIn · Conserfashion</a>
+      </div>
+      <form class="footer-col newsletter" onsubmit="return false">
+        <h2>Stories from the leaders</h2>
+        <p>News from our workshops, collections and the people who protect nature.</p>
+        <label class="visually-hidden" for="nl-email">Email address</label>
+        <div class="field">
+          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
+          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
+        </div>
+      </form>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ConserFashion · Made in Madagascar</p>
+      <p class="tag">#Manjabe4Nature</p>
+    </div>
+  </footer>
+
+  <!-- Photo viewer for the collections -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <img alt="">
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" data-prev aria-label="Previous photo"><span aria-hidden="true">←</span></button>
+      <button type="button" data-next aria-label="Next photo"><span aria-hidden="true">→</span></button>
+      <button type="button" data-close aria-label="Close"><span aria-hidden="true">×</span></button>
+    </div>
+  </dialog>
+
+  <script>
+    // Collections: one panel at a time, chosen from the tabs (WAI-ARIA tabs pattern);
+    // the address names the open one (collections.html#wax) without scrolling the page
+    const tabs = [...document.querySelectorAll('.collection-tabs [role="tab"]')];
+    const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
+
+    function selectTab(index) {
+      tabs.forEach((tab, i) => {
+        const selected = i === index;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        panels[i].hidden = !selected;
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => {
+        selectTab(index);
+        history.replaceState(null, '', '#' + panels[index].id);
+      });
+      // Arrow keys, Home and End move between the tabs and open the one they reach
+      tab.addEventListener('keydown', (event) => {
+        const last = tabs.length - 1;
+        const next = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: last }[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        const target = (next + tabs.length) % tabs.length;
+        tabs[target].focus();
+        tabs[target].click();
+      });
+    });
+
+    // A panel named in the address opens with the tabs in view (it was hidden when the browser looked for it)
+    function openFromHash() {
+      const index = panels.findIndex((panel) => '#' + panel.id === location.hash);
+      if (index < 0) return;
+      selectTab(index);
+      tabs[0].parentNode.scrollIntoView();
+    }
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
+  </script>
+</body>
+</html>
+

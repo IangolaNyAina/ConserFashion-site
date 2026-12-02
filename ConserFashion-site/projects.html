@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our projects · ConserFashion</title>
+  <meta name="description" content="Completed and ongoing ConserFashion projects: textile upcycling, material innovation, plant dyes, community initiatives, runways and trade fairs.">
+  <meta name="theme-color" content="#F7F0E6">
+  <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
+  <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="fr.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="nav.js" defer></script>
+  <script src="lightbox.js" defer></script>
+  <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ConserFashion — home">
+        <img src="assets/logo-maroon.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <div class="nav-item has-sub">
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="sub-who">Who we are<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></button>
+          <div class="sub-menu" id="sub-who">
+            <div class="sub-menu-inner">
+              <a href="index.html#mission"><strong>Mission</strong><span>Our vision, mission and objectives</span></a>
+              <a href="team.html"><strong>Team</strong><span>The people behind ConserFashion</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="collections.html">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Get in touch</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero paper" aria-labelledby="page-title">
+      <div class="container">
+        <div class="hero-board">
+          <div class="hero-board-copy">
+            <h1 id="page-title" class="page-title">Fashion in
+              <span class="circled">action
+                <svg class="scribble" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M156 10C70 6 8 28 9 62c1 36 86 50 168 46 80-4 115-28 111-56C284 22 214 8 136 14c-40 3-68 10-88 20"/></svg>
+              </span>
+            </h1>
+            <p class="body-lg page-hero-lede">Completed and ongoing projects: this is how ConserFashion turns textile waste, plants and runways into tools for conservation.</p>
+            <nav class="jump" aria-label="Project categories">
+              <a class="chip" href="#upcycling">Textile upcycling</a>
+              <a class="chip" href="#material-innovation">Material innovation</a>
+              <a class="chip" href="#plant-dyes">Plant dyes</a>
+              <a class="chip" href="#community">Community initiatives</a>
+              <a class="chip" href="#events">Events &amp; runways</a>
+            </nav>
+          </div>
+          <!-- Moodboard collage: decorative photos and the swatches of the collections -->
+          <div class="collage" aria-hidden="true">
+            <img src="assets/indg.jpeg" alt="" width="641" height="640">
+            <img src="assets/runway-cape.jpg" alt="" width="720" height="1080">
+            <img src="assets/reforest-kids.jpg" alt="" width="720" height="576">
+            <ul class="swatches"><li style="--c: var(--sand)"></li><li style="--c: var(--stone)"></li><li style="--c: var(--olive)"></li><li style="--c: var(--plum)"></li><li style="--c: var(--sage)"></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============
+         One chapter per area: a title, a short description and four photos.
+         Add photos to a .photo-grid freely: --cols sets the columns. -->
+
+    <!-- 01 · Textile upcycling -->
+    <section class="section chapter-section paper" id="upcycling" aria-labelledby="upcycling-title">
+      <div class="container chapter">
+        <div class="chapter-copy">
+          <span class="chapter-num" aria-hidden="true">01</span>
+          <p class="eyebrow">Textile upcycling</p>
+          <h2 id="upcycling-title" class="h2">Giving textiles a second life</h2>
+          <div class="chapter-text">
+            <p>By reusing and transforming existing materials, we give pre-loved textiles a new purpose, creating new possibilities while reducing textile waste. </p>
+            <p>We believe that textiles can have more than one life. It promotes responsible consumption and a more circular approach to fashion.</p>
+          </div>
+        </div>
+        <div class="photo-grid" data-lightbox style="--cols: 2">
+          <button type="button" class="media gallery-item"><img src="assets/PXL_20261015_070810329.MP.jpg" alt="Children crocheting bags from old T-shirts" width="681" height="681" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/57-IMG_7937.jpg" alt="Young women crocheting during a workshop" width="576" height="768" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/WhatsApp Image 2025-02-12 at 14.47.59.jpeg" alt="Crochet bags made from old T-shirts" width="681" height="681" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/PXL_20250812_083812926.PORTRAIT.jpg" alt="Bales of imported second-hand clothes stacked in a Malagasy warehouse" width="717" height="538" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Material innovation -->
+    <section class="section chapter-section stone" id="material-innovation" aria-labelledby="material-title">
+      <div class="container chapter chapter-flip">
+        <div class="chapter-copy">
+          <span class="chapter-num" aria-hidden="true">02</span>
+          <p class="eyebrow">Material innovation</p>
+          <h2 id="material-title" class="h2">From textile scraps to composite boards</h2>
+          <div class="chapter-text">
+            <p>New materials for the scraps that are too small to be sewn again.</p>
+            <p>We transform textile scraps into composite boards using a locally sourced, bio-based binder, creating new possibilities for materials that would otherwise go to waste.</p>
+          </div>
+        </div>
+        <!-- Replace the placeholder with the photos of the boards once they are taken -->
+        <div class="photo-grid" style="--cols: 2">
+          <div class="media placeholder"><span>Photo coming soon</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Plant dyes -->
+    <section class="section chapter-section paper" id="plant-dyes" aria-labelledby="dyes-title">
+      <div class="container chapter">
+        <div class="chapter-copy">
+          <span class="chapter-num" aria-hidden="true">03</span>
+          <p class="eyebrow">Plant dyes</p>
+          <h2 id="dyes-title" class="h2">Colours that come from plants</h2>
+          <div class="chapter-text">
+            <p>Indigo, eco print, natural mordants and local dye plants: alternatives to the synthetic dyes that pollute rivers.</p>
+            <p>Through techniques such as indigo dyeing, ecoprint and natural mordant pastes, we explore alternative ways of colouring textiles while promoting more environmentally conscious practices.</p>
+          </div>
+        </div>
+        <div class="photo-grid" data-lightbox style="--cols: 2">
+          <button type="button" class="media gallery-item"><img src="assets/indigoresult.jpeg" alt="Glasses of natural dye baths in a gradient of colours" width="640" height="320" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/IMG-20261127-WA0072.jpg"alt="Squares of fabric dyed with indigo in shibori patterns, drying on the grass" width="641" height="640" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/mordant.jpeg" alt="Squares of fabric printed with leaves, drying on the grass" width="761" height="916" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/collection/reunion-workshop-3.jpg" alt="A participant holding up a piece of fabric printed with leaves" width="1028" height="752" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Community initiatives -->
+    <section class="section chapter-section stone" id="community" aria-labelledby="community-title">
+      <div class="container chapter chapter-flip">
+        <div class="chapter-copy">
+          <span class="chapter-num" aria-hidden="true">04</span>
+          <p class="eyebrow">Community initiatives</p>
+          <h2 id="community-title" class="h2">With and for local communities</h2>
+          <div class="chapter-text">
+            <p>Reforestation, films and stories that give a voice to the people who protect nature.</p>
+            <p>10% of our sales fund reforestation in Andasibe, where our team plants with local communities. We also dressed the Ocean Defenders film crew in Kivalo and told the stories of women leaders.</p>
+          </div>
+        </div>
+        <div class="photo-grid" data-lightbox style="--cols: 2">
+          <button type="button" class="media gallery-item"><img src="assets/reforest-kids.jpg" alt="Children holding seedlings on a hillside" width="720" height="576" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/reforest-plants.jpg" alt="Rows of young tree seedlings in a nursery" width="692" height="692" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/oceandefender.jpg" alt="A pirogue on a mangrove river in Kivalo" width="672" height="504" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/communautéBoanamary.jpeg" alt="Vatosoa Rakotondrazafy wearing the RAINFOREST collection" width="1200" height="1228" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Events & runways -->
+    <section class="section chapter-section paper" id="events" aria-labelledby="events-title">
+      <div class="container chapter">
+        <div class="chapter-copy">
+          <span class="chapter-num" aria-hidden="true">05</span>
+          <p class="eyebrow">Events &amp; runways</p>
+          <h2 id="events-title" class="h2">Stages where fashion speaks for nature</h2>
+          <div class="chapter-text">
+            <p>Runways, red carpets and trade-fair booths: every stage is a chance to talk about textiles and conservation.</p>
+            <p>We dressed the jury of “Mode Éthique et Durable” with IFM Madagascar, walked A Runway for the Ocean on Ocean Day and held booths at Salon RSE and the International Fair of Madagascar.</p>
+          </div>
+        </div>
+        <div class="photo-grid" data-lightbox style="--cols: 2">
+          <button type="button" class="media gallery-item"><img src="assets/runway-cape.jpg" alt="The honorary cape designed by ConserFashion, displayed on stage" width="720" height="1080" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/runway-jury.jpg" alt="The jury and winners on stage, several wearing ConserFashion pieces" width="900" height="601" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/ocean-day.jpg" alt="A leader walking the red carpet at Ocean Day in a ConserFashion coat" width="657" height="985" loading="lazy"></button>
+          <button type="button" class="media gallery-item"><img src="assets/salon-rse.jpg" alt="Visitors at the ConserFashion booth at Salon RSE" width="726" height="545" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-cream.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+        <p>A slow fashion approach to education and awareness for nature conservation.</p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h2>Explore</h2>
+        <a href="index.html#about">Who we are</a>
+        <a href="index.html#mission">Mission</a>
+        <a href="team.html">Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="collections.html">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="ressources.html#blog">Blog</a>
+        <a href="index.html#partners">Partners</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <a href="mailto:communication@conserfashion.com">communication@conserfashion.com</a>
+        <a href="tel:+261388254867">+261 38 82 548 67</a>
+        <a href="#">Instagram · @conserfashion.mg</a>
+        <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
+        <a href="#">LinkedIn · Conserfashion</a>
+      </div>
+      <form class="footer-col newsletter" onsubmit="return false">
+        <h2>Stories from the leaders</h2>
+        <p>News from our workshops, collections and the people who protect nature.</p>
+        <label class="visually-hidden" for="nl-email">Email address</label>
+        <div class="field">
+          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
+          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
+        </div>
+      </form>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ConserFashion · Made in Madagascar</p>
+      <p class="tag">#Manjabe4Nature</p>
+    </div>
+  </footer>
+
+  <!-- Photo viewer for the projects -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <img alt="">
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" data-prev aria-label="Previous photo"><span aria-hidden="true">←</span></button>
+      <button type="button" data-next aria-label="Next photo"><span aria-hidden="true">→</span></button>
+      <button type="button" data-close aria-label="Close"><span aria-hidden="true">×</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

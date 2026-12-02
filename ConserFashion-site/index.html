@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ConserFashion — Fashion that speaks for nature</title>
+  <meta name="description" content="Born in Madagascar, ConserFashion is an eco-conscious fashion brand using fashion as a powerful tool for environmental conservation.">
+  <meta name="theme-color" content="#F7F0E6">
+  <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
+  <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="fr.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="nav.js" defer></script>
+  <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ConserFashion — home">
+        <img src="assets/logo-maroon.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <div class="nav-item has-sub">
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="sub-who">Who we are<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></button>
+          <div class="sub-menu" id="sub-who">
+            <div class="sub-menu-inner">
+              <a href="index.html#mission"><strong>Mission</strong><span>Our vision, mission and objectives</span></a>
+              <a href="team.html"><strong>Team</strong><span>The people behind ConserFashion</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="projects.html">Projects</a>
+        <a href="collections.html">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Get in touch</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero paper">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Born in Madagascar · <span class="tag">#Manjabe4Nature</span></p>
+          <h1 class="display">
+            Fashion that<br>speaks for
+            <span class="circled">nature
+              <svg class="scribble" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M156 10C70 6 8 28 9 62c1 36 86 50 168 46 80-4 115-28 111-56C284 22 214 8 136 14c-40 3-68 10-88 20"/></svg>
+            </span>
+          </h1>
+          <p class="lede">ConserFashion is an eco-conscious brand using fashion as a powerful tool for environmental conservation. We dress the people who protect our planet&nbsp;— and give their voices a stage.</p>
+          <div class="hero-ctas">
+            <a href="#about" class="btn btn-primary">Discover our story</a>
+            <a href="projects.html" class="btn-link">See our projects <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="proof" aria-label="Key facts">
+            <li><strong>30+</strong> conservation leaders dressed</li>
+            <li><strong>10%</strong> of sales fund reforestation</li>
+            <li><strong>12</strong> partner organisations</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch">
+            <img src="assets/forest-mist.jpg" alt="" width="2000" height="1261">
+          </div>
+          <img class="hero-cutout" src="assets/hero-cutout.png" alt="A woman in a ConserFashion green velvet suit holding a leaf" width="900" height="1801">
+          <div class="badge" aria-hidden="true">
+            <svg viewBox="0 0 160 160">
+              <defs><path id="badge-circle" d="M80 80m-62 0a62 62 0 1 1 124 0a62 62 0 1 1-124 0"/></defs>
+              <circle cx="80" cy="80" r="79" />
+              <!-- <text><textPath href="#badge-circle">SLOW FASHION • UPCYCLED • PLANT-DYED • </textPath></text> -->
+            </svg>
+            <img src="assets/logo-cream.png" alt="" width="640" height="288">
+          </div>
+          <p class="hand-note">
+            <svg viewBox="0 0 100 46" aria-hidden="true"><path d="M96 6C74 4 40 12 14 36"/><path d="M12 22l1 15 15-2"/></svg>
+            Celebrate biodiversity
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Upcycled textiles</span><i>✺</i><span>Plant-based dyes</span><i>✺</i><span>Local craftsmanship</span><i>✺</i><span>Conservation leaders</span><i>✺</i><span>Slow fashion</span><i>✺</i>
+        <span>Upcycled textiles</span><i>✺</i><span>Plant-based dyes</span><i>✺</i><span>Local craftsmanship</span><i>✺</i><span>Conservation leaders</span><i>✺</i><span>Slow fashion</span><i>✺</i>
+      </div>
+    </div>
+
+    <!-- ============ WHY ============ -->
+    <section class="section paper" id="why" aria-labelledby="why-title">
+      <div class="container why-grid">
+        <div class="why-intro">
+          <p class="eyebrow">Why we exist</p>
+          <h2 id="why-title" class="h2">The textile industry is one of the most polluting in the world.</h2>
+          <p class="body-lg">This destructive trend must be reversed — and that is why ConserFashion was born.</p>
+        </div>
+        <dl class="stats">
+          <div class="stat"><dt>Water consumed by the textile industry each year</dt><dd>93B<small>m³</small></dd></div>
+          <div class="stat"><dt>Tonnes of textile waste produced every year</dt><dd>92M<small>t</small></dd></div>
+          <div class="stat"><dt>Of global water pollution comes from textile dyeing</dt><dd>20<small>%</small></dd></div>
+          <div class="stat"><dt>Of water to produce a single cotton T‑shirt</dt><dd>2,700<small>L</small></dd></div>
+        </dl>
+      </div>
+
+      <div class="container">
+        <article class="footprint">
+          <img src="assets/or-foundation.jpg" alt="Bales of imported second-hand clothes stacked in a Malagasy warehouse" width="717" height="538">
+          <div class="footprint-body">
+            <h3 class="h3">Fashion’s footprint in Madagascar</h3>
+            <ul class="footprint-list">
+              <li><strong>Second-hand influx.</strong> More bales of used clothes arrive than the market can absorb, turning the island into a dumping ground for textile waste.</li>
+              <li><strong>Global brand production.</strong> Factories produce for international labels, with limited local value capture.</li>
+              <li><strong>No circular system.</strong> A lack of upcycling and recycling infrastructure means growing waste and missed green jobs.</li>
+              <li><strong>Low awareness.</strong> Very little information on the environmental and social impacts of textiles.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WHO WE ARE ============ -->
+    <section class="section forest" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <figure class="about-media">
+          <div class="media about-main"><img src="assets/movement.jpg" alt="A group of young people wearing ConserFashion pieces, gathered in a garden" width="1600" height="1037"></div>
+          <img class="about-inset" src="assets/vatosoa.jpg" alt="Vatosoa Rakotondrazafy wearing the RAINFOREST collection" width="1200" height="1228">
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow eyebrow-light">Who we are</p>
+          <h2 id="about-title" class="h2">Born in Madagascar. Made for the planet.</h2>
+          <p class="body-lg">We dress conservation leaders and use their visibility, influence and voices to raise awareness, inspire action and bring the protection of nature into everyday conversations.</p>
+          <p>At the same time, we rethink how fashion is designed and produced through textile upcycling, plant-based dyes, local craftsmanship and more responsible practices.</p>
+          <a href="#mission" class="btn btn-outline-light">Our vision &amp; mission</a>
+        </div>
+      </div>
+
+      <div class="container story">
+        <h3 class="h3">Our story</h3>
+        <ol class="story-line">
+          <li><span class="story-year">The beginning</span><h4>A brand is born in Madagascar</h4><p>Faced with imported textile waste and little awareness, ConserFashion starts dressing the people who protect nature.</p></li>
+          <li><span class="story-year">2023</span><h4>On the runway with IFM</h4><p>First edition of “Mode Éthique et Durable” and our first booth at the Salon RSE.</p></li>
+          <li><span class="story-year">2024</span><h4>The honorary cape</h4><p>Second edition: we dress the jury and leaders, and design the cape presented to the winners.</p></li>
+          <li><span class="story-year">Today</span><h4>30+ leaders, one movement</h4><p>From IUCN to Campaign for Nature, leaders wear ConserFashion, and 10% of our sales replant Andasibe.</p></li>
+          <li><span class="story-year">Tomorrow</span><h4>Beyond Madagascar</h4><p>Growing with partners who believe in responsible fashion and African creativity.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ VISION & MISSION ============ -->
+    <section class="section paper-deep" id="mission" aria-labelledby="mission-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Our vision &amp; missions</p>
+            <h2 id="mission-title" class="h2">Fashion as a movement for conservation</h2>
+          </div>
+          <p class="section-head-aside">By blending slow fashion with storytelling, we seek to educate and inspire.</p>
+        </div>
+        <div class="vm">
+          <article class="vm-item">
+            <p class="vm-label">Our vision</p>
+            <p class="vm-quote">“Transform fashion into a force for positive change.”</p>
+            <p>To redefine fashion as a movement for conservation, giving visibility to nature’s guardians and dignity to local communities.</p>
+          </article>
+          <article class="vm-item">
+            <p class="vm-label">Our mission</p>
+            <p class="vm-quote">“Clothing that celebrates African heritage and amplifies conservation leadership.”</p>
+            <p>We design unique, upcycled and ethically crafted pieces, empowering conservation leaders and marginalised communities to live sustainably, confidently and as proud guardians of nature.</p>
+          </article>
+        </div>
+        <ol class="objectives" aria-label="Our objectives">
+          <li><h3>Lead from Madagascar</h3><p>Position Madagascar as a global leader in ethical and sustainable fashion, where style and conservation go hand in hand.</p></li>
+          <li><h3>Raise awareness</h3><p>Educate communities on the impacts of fashion and the value of upcycling and circular economy practices.</p></li>
+          <li><h3>Celebrate leaders</h3><p>Showcase conservation leaders through signature collections, giving them visibility and a platform for storytelling.</p></li>
+          <li><h3>Empower communities</h3><p>Give marginalised and vulnerable communities voice, visibility and confidence as proud guardians of nature.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DO ============ -->
+    <section class="section paper" id="what-we-do" aria-labelledby="wwd-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Our projects</p>
+            <h2 id="wwd-title" class="h2">Five ways we turn clothing into conservation</h2>
+          </div>
+          <p class="section-head-aside">Every garment carries a message of conservation. Every collection is limited, durable and made close to home.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card card-photo bento-a">
+            <img src="assets/patchwork-skirt.jpg" alt="A patchwork skirt made from denim and wax-print offcuts" width="1200" height="800">
+            <div class="card-overlay">
+              <span class="card-num">01</span>
+              <h3 class="h3">Nature-inspired collections</h3>
+              <p>Responsible, limited collections drawn from Madagascar’s forests, reefs and mangroves.</p>
+            </div>
+          </article>
+
+          <article class="card card-photo bento-b">
+            <img src="assets/l-valerie.jpg" alt="Valérie Rafaramihanta on stage in a ConserFashion jacket holding the Lush Spring Prize" width="768" height="512">
+            <div class="card-overlay">
+              <span class="card-num">02</span>
+              <h3 class="h3">Dressing conservation leaders</h3>
+              <p>Their stages become our runway — and their message reaches further.</p>
+            </div>
+          </article>
+
+          <article class="card card-dyes bento-c">
+            <div class="dye-swatches">
+              <figure><img src="assets/indg.jpeg" alt="Squares of fabric dyed with indigo in shibori patterns, drying on the grass" width="641" height="640"></figure>
+              <figure><img src="assets/ecoprint.jpeg" alt="Fabric printed with the shapes and colours of leaves" width="860" height="1542"></figure>
+              <figure><img src="assets/mordants2.jpeg" alt="Hands painting natural mordant paste onto white fabric" width="900" height="1474"></figure>
+            </div>
+            <div class="card-body">
+              <span class="card-num">03</span>
+              <h3 class="h3">Natural Textile Techniques</h3>
+              <p>Exploring indigo dyeing, ecoprint and natural mordant pastes to create colours and patterns on textile fibres.</p>
+            </div>
+          </article>
+
+          <article class="card card-stack bento-d">
+            <img src="assets/workshop-crochet.jpg" alt="Crochet bags made from old T-shirts" width="681" height="681">
+            <div class="card-body">
+              <span class="card-num">04</span>
+              <h3 class="h3">Fabric Scrap Recovery</h3>
+              <p>Fabric scraps are repurposed into new creations, giving discarded textiles a second life.</p>
+            </div>
+          </article>
+
+          <article class="card card-stack bento-e">
+            <img src="assets/artisans-soa.jpg" alt="Malagasy artisans sewing colourful bags" width="450" height="800">
+            <div class="card-body">
+              <span class="card-num">05</span>
+              <h3 class="h3">Malagasy craftsmanship</h3>
+              <p>Made with local artisans and designers, keeping skills and value at home.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-foot">
+          <p>Textile upcycling, material innovation, plant dyes and community initiatives: see our completed and ongoing projects.</p>
+          <a href="projects.html" class="btn btn-primary">Discover all our projects <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IMPACT ============ -->
+    <section class="section paper-deep" id="impact" aria-labelledby="impact-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Impact</p>
+            <h2 id="impact-title" class="h2">From the runway to the reef</h2>
+          </div>
+          <p class="section-head-aside">Workshops, research, runways and campaigns — fashion as a tool for education and advocacy.</p>
+        </div>
+
+        <div class="impact-grid">
+          <article class="impact-card">
+            <div class="media"><img src="assets/runway-cape.jpg" alt="The honorary cape designed by ConserFashion, displayed on stage" width="720" height="1080"></div>
+            <p class="impact-meta"><span>Runway</span> 2023 · 2024</p>
+            <h3>“Mode Éthique et Durable” with IFM Madagascar</h3>
+            <p>We dressed the jury and conservation leaders on the runway, and designed the honorary cape for the winners.</p>
+          </article>
+          <article class="impact-card">
+            <div class="media"><img src="assets/or-foundation.jpg" alt="Shoppers at a second-hand clothing market" width="717" height="538"></div>
+            <p class="impact-meta"><span>Research</span> The OR Foundation</p>
+            <h3>Mapping the second-hand market</h3>
+            <p>Field surveys in Antananarivo and Fianarantsoa on the economic, social and environmental impact of thrift.</p>
+          </article>
+          <article class="impact-card">
+            <div class="media"><img src="assets/ocean-day.jpg" alt="A leader walking the red carpet at Ocean Day in a ConserFashion coat" width="657" height="985"></div>
+            <p class="impact-meta"><span class="chip-ocean">Ocean</span> Ocean Day</p>
+            <h3>A Runway for the Ocean</h3>
+            <p>With the Ministry of Fisheries, UNDP Indonesia and AIS Forum, on fashion’s impact on marine ecosystems.</p>
+          </article>
+          <article class="impact-card">
+            <div class="media"><img src="assets/ecoprintpeople.jpeg" alt="Children crocheting bags from old T-shirts" width="681" height="681"></div>
+            <p class="impact-meta"><span>Workshops</span> Ambatoroka Madagascar</p>
+            <h3>Creative Workshops</h3>
+            <p>Hands-on workshops promoting textile upcycling and creative skills.</p>
+          </article>
+          <article class="impact-card">
+            <div class="media"><img src="assets/ocean-defenders.jpg" alt="A pirogue on a mangrove river in Kivalo" width="672" height="504"></div>
+            <p class="impact-meta"><span class="chip-ocean">Film</span> Ocean Defenders</p>
+            <h3>Dressing the crew in Kivalo</h3>
+            <p>A film on marine conservation and community commitment — an alliance of style, culture and nature.</p>
+          </article>
+          <article class="impact-card">
+            <div class="media"><img src="assets/salon-rse.jpg" alt="The ConserFashion booth at Salon RSE" width="726" height="545"></div>
+            <p class="impact-meta"><span>Events</span> Salon RSE · FIM</p>
+            <h3>Talking textiles at trade fairs</h3>
+            <p>Booths at Salon RSE 2023 &amp; 2024 and the International Fair of Madagascar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LANDSCAPES ============ -->
+    <section class="section ocean" aria-labelledby="land-title">
+      <div class="container">
+        <div class="land-head">
+          <h2 id="land-title" class="display-md">Inspired by nature <br>and ocean landscapes</h2>
+          <p class="body-lg">From the Tsingy to the mangroves, Madagascar’s ecosystems are some of the most unique — and threatened — on Earth. They shape every collection we make.</p>
+        </div>
+        <ul class="landscapes">
+          <li><div class="media"><img src="assets/m-tsingy.jpg" alt="The limestone needles of the Tsingy" width="701" height="1052"></div><span>Tsingy</span></li>
+          <li><div class="media"><img src="assets/m-baobabs.jpg" alt="Baobab trees reflected in still water" width="612" height="408"></div><span>Baobabs</span></li>
+          <li><div class="media"><img src="assets/m-baobab-island.jpg" alt="A baobab growing on a rocky islet among mangroves" width="563" height="602"></div><span>Mangroves</span></li>
+          <li><div class="media"><img src="assets/m-pirogue.jpg" alt="Traditional sailing pirogues on a turquoise lagoon" width="1199" height="669"></div><span>Lagoons</span></li>
+          <li><div class="media"><img src="assets/m-misty-forest.jpg" alt="Mist over a dense rainforest canopy" width="550" height="412"></div><span>Rainforest</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ENVIRONMENTAL IMPACT ============ -->
+    <section class="section paper" id="environmental-impact" aria-labelledby="env-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Environmental impact</p>
+            <h2 id="env-title" class="h2">Nothing is wasted, not even a scrap</h2>
+          </div>
+          <p class="section-head-aside">Fabric offcuts, upcycling, sustainable practices and CSR workshops: how we reduce fashion’s footprint, one piece at a time.</p>
+        </div>
+        <ol class="steps steps-4">
+          <li class="step"><div class="media"><img src="assets/wax-tote.jpg" alt="A tote bag sewn from wax-print fabric offcuts" width="756" height="756"></div><span class="step-num">01</span><h3>Fabric Scrap Recovery</h3><p>Fabric scraps are collected and repurposed into new creations, reducing textile waste and giving materials a second life.</p></li>
+          <li class="step"><div class="media"><img src="assets/denim-jacket.jpg" alt="Worn T-shirts collected for upcycling" width="540" height="540"></div><span class="step-num">02</span><h3>Upcycling</h3><p>Discarded textiles are transformed into new clothing, bags and accessories through creative upcycling techniques.</p></li>
+          <li class="step"><div class="media"><img src="assets/indg.jpeg" alt="Glasses of natural dye baths in a gradient of colours" width="640" height="320"></div><span class="step-num">03</span><h3>Natural Dyeing</h3><p>Exploring indigo dyeing, ecoprint and natural mordant pastes to develop alternative approaches to textile creation.</p></li>
+          <li class="step"><div class="media"><img src="assets/salon-rse.jpg" alt="The ConserFashion booth at Salon RSE" width="726" height="545"></div><span class="step-num">04</span><h3>Material Innovation</h3><p>Textile scraps are transformed into composite boards using a bio-based binder, giving waste materials a new purpose.</p></li>
+        </ol>
+
+        <div class="section-foot">
+          <p>Conservation leaders, textile waste and more: everything ConserFashion changes, on one page.</p>
+          <a href="impact.html" class="btn btn-primary">See our impact <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REFORESTATION ============ -->
+    <section class="reforest" aria-labelledby="reforest-title">
+      <img class="reforest-bg" src="assets/forest-mist.jpg" alt="" width="2000" height="1261">
+      <div class="container reforest-inner">
+        <div class="reforest-copy">
+          <p class="eyebrow eyebrow-light">Reforestation · Andasibe</p>
+          <h2 id="reforest-title" class="display-md"><span class="big-num">10%</span> of every sale grows back the forest of Andasibe.</h2>
+          <p class="body-lg">During planting season, our team plants alongside local communities. Each tree is another step toward restoring forests and protecting biodiversity. Together, let’s grow hope.</p>
+        </div>
+        <div class="reforest-photos">
+          <div class="media"><img src="assets/reforest-hands.jpg" alt="Hands planting a seedling" width="629" height="800"></div>
+          <div class="media"><img src="assets/reforest-kids.jpg" alt="Children holding seedlings on a hillside" width="720" height="576"></div>
+          <div class="media"><img src="assets/reforest-plants.jpg" alt="Rows of young tree seedlings in a nursery" width="692" height="692"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERS ============ -->
+    <section class="section paper" id="partners" aria-labelledby="partners-title">
+      <div class="container">
+        <div class="partners-head">
+          <p class="eyebrow">Our partners</p>
+          <h2 id="partners-title" class="h2">They already trust us</h2>
+          <p class="partners-sub">Could it be you?</p>
+          <span class="partners-bar" aria-hidden="true"></span>
+        </div>
+        <ul class="partners">
+          <li><img src="assets/partners/medd.png" alt="Ministry of the Environment and Sustainable Development" width="209" height="211"><span>Ministry of the Environment &amp; Sustainable Development</span></li>
+          <li><img src="assets/partners/mpeb.png" alt="Ministry of Fisheries and Blue Economy" width="204" height="247"><span>Ministry of Fisheries &amp; Blue Economy</span></li>
+          <li><img src="assets/partners/undp.png" alt="UNDP" width="144" height="287"><span>UNDP</span></li>
+          <li><img src="assets/partners/natiora-defenders.png" alt="Natiora Defenders" width="360" height="153"><span>Natiora Defenders</span></li>
+          <li><img src="assets/partners/or-foundation.png" alt="The OR Foundation" width="256" height="133"><span>The OR Foundation</span></li>
+          <li><img src="assets/partners/heri.png" alt="Heri Madagascar" width="225" height="225"><span>Heri Madagascar</span></li>
+          <li><img src="assets/partners/beolobe.png" alt="Beolobe" width="256" height="166"><span>Beolobe</span></li>
+          <li><img src="assets/partners/ifm.png" alt="Institut Français de Madagascar" width="207" height="138"><span>Institut Français de Madagascar</span></li>
+          <li><img src="assets/partners/eco-impact.png" alt="Eco Impact" width="238" height="238"><span>Eco Impact</span></li>
+          <li><img src="assets/partners/ocean-defenders.png" alt="Ocean Defenders" width="360" height="180"><span>Ocean Defenders</span></li>
+          <li><img src="assets/partners/runway.png" alt="Runway" width="360" height="361"><span>Runway</span></li>
+          <li><img src="assets/partners/endrigna.png" alt="Endrigna Eco Village" width="278" height="132"><span>Endrigna Eco Village</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PARTNER WITH US ============ -->
+    <section class="section maroon" id="partner" aria-labelledby="partner-title">
+      <div class="container partner-grid">
+        <div class="partner-copy">
+          <p class="eyebrow eyebrow-light">Partner with us</p>
+          <h2 id="partner-title" class="display-md">Let’s build this future together!</h2>
+          <p class="body-lg">We want to grow ConserFashion beyond Madagascar and work with partners who believe in responsible fashion, African creativity and businesses that create positive impact.</p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-turmeric">Propose a partnership</a>
+            <a href="projects.html" class="btn btn-outline-light">Explore our projects</a>
+          </div>
+        </div>
+        <ol class="offers">
+          <li>
+            <h3>Capsule collections</h3>
+            <p>Co-develop limited editions that combine our Malagasy identity with recycled, upcycled and responsibly sourced materials.</p>
+          </li>
+          <li>
+            <h3>Awareness campaigns</h3>
+            <p>Spotlight Madagascar’s unique, threatened ecosystems and inspire more sustainable choices worldwide.</p>
+          </li>
+          <li>
+            <h3>Community &amp; education</h3>
+            <p>Invest in workshops and training that strengthen local economies and nurture the next conservation leaders.</p>
+          </li>
+          <li>
+            <h3>Corporate engagement and everything</h3>
+            <p>Strengthen your CSR and build sustainable, ethical eco-branding through fashion and design.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section paper-deep" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Testimonials</p>
+            <h2 id="testimonials-title" class="h2">In their own words</h2>
+          </div>
+          <p class="section-head-aside">Conservation leaders who wear ConserFashion tell what it means to them. Their words were first shared on our Facebook page.</p>
+        </div>
+        <ul class="testimonials">
+          <li class="testimonial">
+            <blockquote><p>What pride to wear the colours of my country, what pride to show my passion, the baobabs, and what pride to show the richness of my country, wearing a creation that upholds the values of our nation.</p></blockquote>
+            <div class="testimonial-author"><img src="assets/testimonials/seheno.jpg" alt="" width="240" height="240"><p><strong>Dr Seheno Andriantsaralaza</strong><span>Baobab restoration champion</span></p></div>
+          </li>
+          <li class="testimonial">
+            <blockquote><p>ConserFashion offers a playful, committed approach that makes environmental actors visible. The Giraffe kimono, a real favourite for my daughter and me, brings life to suit-and-tie meetings.</p></blockquote>
+            <div class="testimonial-author"><img src="assets/testimonials/tiana.jpg" alt="" width="240" height="240"><p><strong>Tiana Andriamanana</strong><span>Executive Director, Fanamby</span></p></div>
+          </li>
+          <li class="testimonial">
+            <blockquote><p>My outfit perfectly showcased the Ocean Defenders of Madagascar, whom I had the honour of representing internationally at the Lush Prize ceremony.</p></blockquote>
+            <div class="testimonial-author"><img src="assets/testimonials/valerie.jpg" alt="" width="240" height="240"><p><strong>Valérie Rafaramihanta</strong><span>Communications Officer, Natiora Defenders</span></p></div>
+          </li>
+          <li class="testimonial">
+            <blockquote><p>I particularly support initiatives like ConserFashion, which gives leaders, and women leaders, the opportunity to confirm their presence and visibility in strategic discussions at national and international level, while contributing to conservation efforts through its very concept.</p></blockquote>
+            <div class="testimonial-author"><img src="assets/testimonials/hantaniaina.jpg" alt="" width="240" height="240"><p><strong>Hantaniaina Rabesandratana</strong><span>Head of Programme, WaterAid Madagascar</span></p></div>
+          </li>
+          <li class="testimonial">
+            <blockquote><p>I love wearing clothes that reflect the beauty and magnificence of marine biodiversity.</p></blockquote>
+            <div class="testimonial-author"><img src="assets/testimonials/tantely.jpg" alt="" width="240" height="240"><p><strong>Tantely Tianarisoa</strong><span>Nature-based Solutions Officer, IUCN ESARO</span></p></div>
+          </li>
+          <li class="testimonial">
+            <blockquote><p>By wearing this magnificent dress, I want to draw attention to the importance of biodiversity conservation. ConserFashion’s creations catch the eye and awaken collective awareness. Wearing it, I showcase not only the beauty of the creation, but also my ideas and my commitment to preserving biodiversity.</p></blockquote>
+            <div class="testimonial-author"><img src="assets/testimonials/saroy.jpg" alt="" width="240" height="240"><p><strong>Saroy Rasoloson</strong><span>Agronomist, Tour Label CBD Consulting</span></p></div>
+          </li>
+          <li class="testimonial">
+            <blockquote><p>I’m a fan of the concept and of the products, which combine aesthetics, sustainability and nature. ConserFashion is developing an impactful model.</p></blockquote>
+            <div class="testimonial-author"><img src="assets/testimonials/mirana.jpg" alt="" width="240" height="240"><p><strong>Mirana Razakamahefa</strong><span>UP Agency</span></p></div>
+          </li>
+        </ul>
+        <div class="section-foot">
+          <p>More testimonials from the leaders we dress, on our Facebook page.</p>
+          <a href="#" class="btn btn-outline">See them on Facebook <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section paper" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title" class="display-md">Let’s talk</h2>
+          <p class="body-lg">A partnership, a question about a piece, a press request or a workshop idea? Write to us.</p>
+          <dl class="contact-list">
+            <div><dt>Email</dt><dd><a href="mailto:communication@conserfashion.com">conserfashionteam@gmail.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+261388254867">+261 38 82 548 67</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="#">@conserfashion.mg</a></dd></div>
+            <div><dt>Facebook</dt><dd><a href="#">Conserfashion#Manjabe4Nature</a></dd></div>
+            <div><dt>LinkedIn</dt><dd><a href="#">Conserfashion</a></dd></div>
+          </dl>
+        </div>
+        <form class="contact-form" onsubmit="return false">
+          <div class="form-row">
+            <div class="form-field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" placeholder="Your name…"></div>
+            <div class="form-field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…"></div>
+          </div>
+          <div class="form-field">
+            <label for="c-subject">Subject</label>
+            <select id="c-subject" name="subject"><option>Partnership</option><option>A question about a piece</option><option>Press</option><option>Workshops</option><option>Other</option></select>
+          </div>
+          <div class="form-field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="5" placeholder="Tell us about your project…"></textarea></div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-cream.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+        <p>A slow fashion approach to education and awareness for nature conservation.</p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h2>Explore</h2>
+        <a href="index.html#about">Who we are</a>
+        <a href="index.html#mission">Mission</a>
+        <a href="team.html">Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="collections.html">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="ressources.html#blog">Blog</a>
+        <a href="index.html#partners">Partners</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <a href="mailto:communication@conserfashion.com">communication@conserfashion.com</a>
+        <a href="tel:+261388254867">+261 38 82 548 67</a>
+        <a href="#">Instagram · @conserfashion.mg</a>
+        <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
+        <a href="#">LinkedIn · Conserfashion</a>
+      </div>
+      <form class="footer-col newsletter" onsubmit="return false">
+        <h2>Stories from the leaders</h2>
+        <p>News from our workshops, collections and the people who protect nature.</p>
+        <label class="visually-hidden" for="nl-email">Email address</label>
+        <div class="field">
+          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
+          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
+        </div>
+      </form>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ConserFashion · Made in Madagascar</p>
+      <p class="tag">#Manjabe4Nature</p>
+    </div>
+  </footer>
+</body>
+</html>

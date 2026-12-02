@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our team — ConserFashion</title>
+  <meta name="description" content="Meet the designers, makers and storytellers behind ConserFashion, working hand in hand with Malagasy artisans.">
+  <meta name="theme-color" content="#F7F0E6">
+  <!-- Hide the page until i18n.js has swapped in French, to avoid a flash of English -->
+  <script>try{var q=location.search;if(/[?&]lang=fr/.test(q)||(!/[?&]lang=en/.test(q)&&localStorage.getItem('cf-lang')==='fr'))document.documentElement.classList.add('lang-pending')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="fr.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="nav.js" defer></script>
+  <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ConserFashion — home">
+        <img src="assets/logo-maroon.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <div class="nav-item has-sub">
+          <button type="button" class="nav-trigger is-current" aria-expanded="false" aria-controls="sub-who">Who we are<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></button>
+          <div class="sub-menu" id="sub-who">
+            <div class="sub-menu-inner">
+              <a href="index.html#mission"><strong>Mission</strong><span>Our vision, mission and objectives</span></a>
+              <a href="team.html" aria-current="page"><strong>Team</strong><span>The people behind ConserFashion</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="projects.html">Projects</a>
+        <a href="collections.html">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Get in touch</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero paper" aria-labelledby="page-title">
+      <div class="container">
+        <!-- <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Team</span></nav> -->
+        <div class="hero-board">
+          <div class="hero-board-copy">
+            <h1 id="page-title" class="page-title">The people behind the
+              <span class="circled">seams
+                <svg class="scribble" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M156 10C70 6 8 28 9 62c1 36 86 50 168 46 80-4 115-28 111-56C284 22 214 8 136 14c-40 3-68 10-88 20"/></svg>
+              </span>
+            </h1>
+            <p class="body-lg page-hero-lede">A small team of designers, makers and storytellers, working hand in hand with Malagasy artisans to make fashion speak for nature.</p>
+            <!-- <p class="note">Photos, names and biographies to be provided by the team.</p> -->
+          </div>
+          <!-- Moodboard collage: decorative photos and the swatches of the collections -->
+          <div class="collage" aria-hidden="true">
+            <img src="assets/reforest-team.jpg" alt="" width="700" height="560">
+            <img src="assets/artisans-soa.jpg" alt="" width="450" height="800">
+            <img src="assets/movement-2.jpg" alt="" width="1600" height="1037">
+            <ul class="swatches"><li style="--c: var(--sand)"></li><li style="--c: var(--stone)"></li><li style="--c: var(--olive)"></li><li style="--c: var(--plum)"></li><li style="--c: var(--sage)"></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <!-- Each member: replace the .portrait placeholder with
+         <div class="portrait"><img src="assets/team/name.jpg" alt="" width="…" height="…"></div> -->
+    <section class="section paper" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Team</p>
+            <h2 id="team-title" class="h2">Meet the team</h2>
+          </div>
+          <p class="section-head-aside">Eight people, one conviction: fashion can protect nature.</p>
+        </div>
+        <ul class="team">
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Founder &amp; Creative Director</p>
+            <p class="bio">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Head of Design &amp; Production</p>
+            <p class="bio">Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper. Aenean lacinia bibendum nulla sed consectetur. Sed posuere consectetur est at lobortis. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Communication &amp; Partnerships</p>
+            <p class="bio">Cras mattis consectetur purus sit amet fermentum. Maecenas sed diam eget risus varius blandit sit amet non magna. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Donec sed odio dui.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Research &amp; Workshops</p>
+            <p class="bio">Aenean lacinia bibendum nulla sed consectetur. Sed posuere consectetur est at lobortis.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Lorem ipsum dolor</p>
+            <p class="bio">Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Curabitur blandit tempus porttitor. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Etiam porta sem malesuada magna mollis euismod. Vestibulum id ligula porta felis euismod semper.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Lorem ipsum dolor</p>
+            <p class="bio">Etiam porta sem malesuada magna mollis euismod. Donec sed odio dui.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Lorem ipsum dolor</p>
+            <p class="bio">Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Maecenas faucibus mollis interdum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+          <li class="member">
+            <div class="portrait"><span>Photo</span></div>
+            <h3>Full name</h3>
+            <p class="role">Lorem ipsum dolor</p>
+            <p class="bio">Integer posuere erat a ante venenatis dapibus. Maecenas faucibus mollis interdum. Donec id elit non mi porta gravida at eget metus. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Sed posuere consectetur est at lobortis.</p>
+            <button type="button" class="bio-toggle" aria-expanded="false"><span class="more-label">Read more</span><span class="more-less">Read less</span></button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-cream.png" alt="ConserFashion #Manjabe4Nature" width="640" height="288">
+        <p>A slow fashion approach to education and awareness for nature conservation.</p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h2>Explore</h2>
+        <a href="index.html#about">Who we are</a>
+        <a href="index.html#mission">Mission</a>
+        <a href="team.html">Team</a>
+        <a href="projects.html">Projects</a>
+        <a href="collections.html">Collections</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="ressources.html">Resources</a>
+        <a href="ressources.html#blog">Blog</a>
+        <a href="index.html#partners">Partners</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <a href="mailto:communication@conserfashion.com">communication@conserfashion.com</a>
+        <a href="tel:+261388254867">+261 38 82 548 67</a>
+        <a href="#">Instagram · @conserfashion.mg</a>
+        <a href="#">Facebook · Conserfashion#Manjabe4Nature</a>
+        <a href="#">LinkedIn · Conserfashion</a>
+      </div>
+      <form class="footer-col newsletter" onsubmit="return false">
+        <h2>Stories from the leaders</h2>
+        <p>News from our workshops, collections and the people who protect nature.</p>
+        <label class="visually-hidden" for="nl-email">Email address</label>
+        <div class="field">
+          <input id="nl-email" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="your@email.com…">
+          <button type="submit" class="btn btn-turmeric btn-sm">Subscribe</button>
+        </div>
+      </form>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ConserFashion · Made in Madagascar</p>
+      <p class="tag">#Manjabe4Nature</p>
+    </div>
+  </footer>
+
+  <script>
+    // Biographies longer than three lines are cut; "Read more" shows the rest
+    const bios = document.querySelectorAll('.member .bio');
+    function measureBios() {
+      bios.forEach((bio) => {
+        const toggle = bio.nextElementSibling;
+        if (toggle.getAttribute('aria-expanded') === 'true') return;
+        toggle.classList.toggle('is-needed', bio.scrollHeight > bio.clientHeight + 1);
+      });
+    }
+    bios.forEach((bio) => {
+      const toggle = bio.nextElementSibling;
+      toggle.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(open));
+        bio.classList.toggle('is-open', open);
+      });
+    });
+    // Measure again once the fonts are in, and whenever the width or the language changes
+    document.fonts.ready.then(measureBios);
+    window.addEventListener('resize', measureBios);
+    document.addEventListener('click', (event) => {
+      if (event.target.closest('[data-lang]')) setTimeout(measureBios);
+    });
+    measureBios();
+  </script>
+</body>
+</html>
